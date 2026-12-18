@@ -123,9 +123,12 @@ qa('[data-call]').forEach(x=>x.addEventListener('click',()=>push({event:'click_t
     const n=(q('input[name="name"]',f)||{value:''}).value.trim().split(/\s+/)[0].slice(0,40);const h=q('h3',ok);if(h&&n)h.textContent='Thank you, '+n+'.';f.hidden=true;ok.hidden=false;
     if(!LIVE){const pn=q('[data-preview-note]',ok);if(pn)pn.hidden=false}ok.focus()};
    if(!LIVE){window.setTimeout(done,700);return}
-   fetch(f.action,{method:'POST',body:new FormData(f),credentials:'same-origin',headers:{'Accept':'application/json'}}).then(r=>{if(!r.ok)throw new Error(String(r.status));done()})
+   prep(f).then(fd=>fetch(f.action,{method:'POST',body:fd,credentials:'same-origin',headers:{'Accept':'application/json'}})).then(r=>{if(!r.ok)throw new Error(String(r.status));done()})
     .catch(()=>{st.textContent=f.dataset.error||'Something went wrong and your request wasn’t sent. Please try again.';st.hidden=false;b.disabled=false;b.textContent=label})})})}}
 
+/* photos are made smaller in the browser before sending (long side 2048 px), so requests stay fast on phones and fit in one email */
+const shrink=async file=>{try{if(!/^image\/(jpeg|png|heic|heif|webp)$/.test(file.type)||typeof createImageBitmap!=='function')return file;const b=await createImageBitmap(file,{imageOrientation:'from-image'});const s=Math.min(1,2048/Math.max(b.width,b.height));if(s===1&&file.size<1572864){if(b.close)b.close();return file}const c=d.createElement('canvas');c.width=Math.round(b.width*s);c.height=Math.round(b.height*s);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(b,0,0,c.width,c.height);if(b.close)b.close();const out=await new Promise(r=>c.toBlob(r,'image/jpeg',0.82));if(!out||out.size>=file.size)return file;return new File([out],(file.name||'photo').replace(/\.[^.]+$/,'')+'.jpg',{type:'image/jpeg'})}catch(e){return file}};
+const prep=async f=>{const fd=new FormData(f);let fs=[];try{fs=fd.getAll('photos').filter(x=>x&&x.size)}catch(e){}if(!fs.length)return fd;fd.delete('photos');for(const x of fs)fd.append('photos',await shrink(x));return fd};
 /* cookie choices (Consent Mode v2): analytics stays off until the visitor agrees */
 {const ck=q('#ck'),dlg=q('#cks'),an=q('#ck-an'),mb=q('#mbar');
  const get=()=>{try{const v=JSON.parse(store.get('ls-consent')||'null');return v&&v.v===1?v:null}catch(e){return null}};

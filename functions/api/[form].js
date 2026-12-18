@@ -7,7 +7,8 @@
 //   4. Verifies Cloudflare Turnstile when TURNSTILE_SECRET is set.
 //   5. Validates every field against functions-lib/forms.js, which the build reads from the real forms:
 //      known fields only, required fields present, maximum lengths, allowed options, email, phone and URL formats.
-//   6. Stores photos in the private R2 bucket (binding LEADS) after checking the file signature, never the file name.
+//   6. Checks each photo's file signature (never the file name), attaches the photos to the request email (free, no storage needed),
+//      and also stores them in the private R2 bucket when the optional LEADS binding exists.
 //   7. Saves the request as JSON in the same bucket and sends it to FORM_WEBHOOK_URL, signed with FORM_WEBHOOK_SECRET.
 //   8. Answers JSON to the page script, or a 303 redirect to the thank-you page when the browser posted the form itself.
 // Nothing the visitor typed is ever written back into a response, so nothing can be reflected into a page.
@@ -31,6 +32,7 @@ const MB = 1024 * 1024;
 const MAX_BODY = 40 * MB;        // five photos of up to 10 MB would exceed this; the page script checks the total too
 const MAX_PHOTO = 10 * MB;
 const MAX_PHOTOS = 5;
+const MAX_ATTACH = 17 * MB;     // photos attached to one email; base64 makes it about 23 MB, under the 25 MiB limit for a verified inbox
 const MAX_ENTRIES = 80;
 const MIN_FILL_MS = 3000;
 const THANKS = {
@@ -148,6 +150,12 @@ function imageKind(b) {
     if (['mif1', 'msf1'].includes(brand)) return ['heif', 'image/heif'];
   }
   return null;
+}
+
+function toBase64(bytes) {
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
 }
 
 async function hmacHex(secret, body) {
@@ -270,6 +278,8 @@ export async function onRequest(context) {
   const month = now.toISOString().slice(0, 7).replace('-', '/');
   const photos = [];
   let dropped = 0;
+  const attachments = [];
+  let attachedBytes = 0;
   if (rules.photos) {
     const files = data.getAll('photos').filter((f) => typeof f === 'object' && f && typeof f.arrayBuffer === 'function' && f.size > 0);
     if (files.length > MAX_PHOTOS) return fail(request, 400, 'too_many_photos');
@@ -278,11 +288,17 @@ export async function onRequest(context) {
       const bytes = new Uint8Array(await f.arrayBuffer());
       const kind = imageKind(bytes.subarray(0, 16));
       if (!kind) return fail(request, 400, 'photo_type');
+      const n = photos.length + dropped + 1;
+      const fname = `${id}-photo-${n}.${kind[0]}`;
+      if (attachedBytes + bytes.length <= MAX_ATTACH) {
+        attachments.push({ content: toBase64(bytes), filename: fname, type: kind[1], disposition: 'attachment' });
+        attachedBytes += bytes.length;
+      }
       if (!env.LEADS) {
         dropped += 1;
         continue;
       }
-      const key = `photos/${month}/${id}-${photos.length + 1}.${kind[0]}`;
+      const key = `photos/${month}/${fname}`;
       await env.LEADS.put(key, bytes, { httpMetadata: { contentType: kind[1], contentDisposition: 'attachment' } });
       photos.push(key);
     }
@@ -340,14 +356,15 @@ export async function onRequest(context) {
   if (mail) {
     const lines = Object.entries(fields).map(([k, v]) => `${k.replace(/_/g, ' ')}: ${Array.isArray(v) ? v.join(', ') : v}`);
     const text = [`New ${form.replace(/-/g, ' ')} request (${country === 'in' ? 'India' : 'Canada'})`, '', ...lines, '',
-      `Page: ${record.page}`, `Photos: ${photos.length}${photos.length ? ' (in the R2 bucket: ' + photos.join(', ') + ')' : ''}`,
+      `Page: ${record.page}`, `Photos: ${photos.length + dropped} received, ${attachments.length} attached to this email${photos.length ? ' (also in the R2 bucket)' : ''}${photos.length + dropped > attachments.length ? '. Some photos were too large to attach; ask the client to send them by WhatsApp or email.' : ''}`,
       `Marketing consent: ${record.consent.marketing ? 'yes' : 'no'}`, `Received: ${record.received_at}`, `Request id: ${id}`].join('\n');
     const name = String(fields.name || '').slice(0, 80);
     const body2 = { to: env.FORM_EMAIL_TO, from: env.FORM_EMAIL_FROM, subject: `LifeSpace ${country === 'in' ? 'India' : 'Canada'}: ${form.replace(/-/g, ' ')} from ${name}`, text };
+    if (attachments.length) body2.attachments = attachments;
     if (fields.email) body2.headers = { 'Reply-To': fields.email };
     try {
       const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(env.CF_ACCOUNT_ID)}/email/sending/send`, {
-        method: 'POST', body: JSON.stringify(body2), redirect: 'error', signal: AbortSignal.timeout(10000),
+        method: 'POST', body: JSON.stringify(body2), redirect: 'error', signal: AbortSignal.timeout(20000),
         headers: { Authorization: `Bearer ${env.CF_EMAIL_TOKEN}`, 'Content-Type': 'application/json' },
       });
       const j = await r.json().catch(() => ({}));
@@ -356,7 +373,7 @@ export async function onRequest(context) {
       emailed = false;
     }
   }
-  console.log(JSON.stringify({ form, id, saved, sent, emailed, photos: photos.length }));
+  console.log(JSON.stringify({ form, id, saved, sent, emailed, photos: photos.length + dropped, attached: attachments.length }));
   if (!saved && !sent && !emailed) return fail(request, 502, 'delivery');
   return done(request, form, country);
 }
