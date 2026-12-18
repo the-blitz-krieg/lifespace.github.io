@@ -8,10 +8,10 @@ h1: "Choosing blinds for traditional Kerala homes"
 primary_keyword: "blinds for kerala traditional homes"
 secondary_keywords: ["nalukettu window design", "kerala traditional house blinds", "blinds for wooden windows kerala", "verandah blinds kerala", "heritage home blinds kerala"]
 category: "Style and Vastu|/in-en/blog/topic/style-and-vastu/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-01
+updated: 2026-12-01
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/bamboo-chick-blinds/, /in-en/sheer-blinds/, /in-en/wooden-blinds/, /in-en/blog/monsoon-blinds-kerala-balconies/]

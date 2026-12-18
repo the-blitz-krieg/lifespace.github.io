@@ -8,10 +8,10 @@ h1: "Blinds for schools and colleges"
 primary_keyword: "blinds for schools"
 secondary_keywords: ["classroom blinds", "school window blinds india", "college auditorium blinds", "blinds for smart classroom glare", "school blinds safety"]
 category: "Projects and commercial|/in-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-14
+updated: 2026-12-17
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/commercial/, /in-en/sunscreen-blinds/, /in-en/vertical-blinds/, /in-en/projects/]

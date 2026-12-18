@@ -8,10 +8,10 @@ h1: "Low-E windows and blinds: do you still need both?"
 primary_keyword: "low-e windows and blinds"
 secondary_keywords: ["do i need blinds with low e windows", "low e glass and shades", "solar heat gain coefficient blinds", "blinds for new energy efficient windows", "triple pane windows blinds"]
 category: "Energy and climate|/ca-en/blog/topic/energy-and-climate/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Beth"
+published: 2026-12-18
+updated: 2026-12-18
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/cellular-shades/, /ca-en/solar-shades/, /ca-en/energy-efficient-blinds/, /ca-en/blog/do-blinds-reduce-heat-loss/]

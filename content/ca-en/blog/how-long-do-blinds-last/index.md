@@ -8,10 +8,10 @@ h1: "How long do blinds last? Lifespan by type"
 primary_keyword: "how long do blinds last"
 secondary_keywords: ["lifespan of window blinds", "how long do cellular shades last", "when to replace blinds", "how long do motorized shades last", "do blinds wear out"]
 category: "Care and repair|/ca-en/blog/topic/care-and-repair/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Beth"
+published: 2026-12-15
+updated: 2026-12-15
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/warranty/, /ca-en/blog/repair-or-replace-blinds/, /ca-en/blog/stop-sun-fading-uv-blinds/, /ca-en/blog/motorized-blind-care-batteries/]

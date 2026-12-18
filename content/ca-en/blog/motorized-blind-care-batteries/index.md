@@ -8,9 +8,9 @@ h1: "Caring for motorized blinds: batteries, charging and winter cold"
 primary_keyword: "motorized blinds battery"
 secondary_keywords: ["how long do motorized blind batteries last", "charging motorized shades", "motorized shades not working", "motorized blinds cold weather", "smart shade hub troubleshooting"]
 category: "Care and repair|/ca-en/blog/topic/care-and-repair/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
+author: "Beth"
+reviewed_by: "Mathew"
+published: 2026-12-03
 updated: 2026-12-08
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]

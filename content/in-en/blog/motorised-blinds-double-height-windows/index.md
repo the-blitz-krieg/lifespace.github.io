@@ -8,10 +8,10 @@ h1: "Motorised blinds for double-height windows and villas"
 primary_keyword: "motorised blinds for double height windows"
 secondary_keywords: ["double height window blinds", "blinds for tall windows villa", "motorised curtains double height", "duplex living room blinds", "large window motorised blinds india"]
 category: "Motorised and smart|/in-en/blog/topic/motorised-and-smart/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-05
+updated: 2026-12-05
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/motorised-blinds/, /in-en/sunscreen-blinds/, /in-en/blog/villa-window-treatments/, /in-en/blog/smart-home-planning-where-blinds-fit/]

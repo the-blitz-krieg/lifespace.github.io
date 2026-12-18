@@ -8,10 +8,10 @@ h1: "Window covering trends for 2027"
 primary_keyword: "window covering trends 2027"
 secondary_keywords: ["blinds trends 2027", "window treatment trends", "shade trends 2027", "modern window coverings ideas", "smart blinds trend"]
 category: "Style and design|/ca-en/blog/topic/style-and-design/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-17
+updated: 2026-12-17
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/motorized-blinds/, /ca-en/woven-wood-shades/, /ca-en/solar-shades/, /ca-en/blog/layering-blinds-and-curtains/]

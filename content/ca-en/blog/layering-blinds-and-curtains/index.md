@@ -8,10 +8,10 @@ h1: "Layering blinds and drapery: how designers do it"
 primary_keyword: "layering blinds and curtains"
 secondary_keywords: ["blinds and curtains together", "drapery over shades", "how to layer window treatments", "roller shades with drapes", "curtains over blinds ideas"]
 category: "Style and design|/ca-en/blog/topic/style-and-design/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Liz"
+published: 2026-12-15
+updated: 2026-12-15
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/solar-shades/, /ca-en/roller-blinds/, /ca-en/cellular-shades/, /ca-en/blog/living-room-blinds-large-windows/]

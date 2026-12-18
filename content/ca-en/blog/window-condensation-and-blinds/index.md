@@ -8,10 +8,10 @@ h1: "Window condensation and blinds: what causes it and what helps"
 primary_keyword: "window condensation behind blinds"
 secondary_keywords: ["condensation on windows in winter", "do blinds cause condensation", "mould on window blinds", "cellular shades condensation", "how to stop window condensation"]
 category: "Energy and climate|/ca-en/blog/topic/energy-and-climate/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-01
+updated: 2026-12-01
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/cellular-shades/, /ca-en/faux-wood-blinds/, /ca-en/blog/do-blinds-reduce-heat-loss/]

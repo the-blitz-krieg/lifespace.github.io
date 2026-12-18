@@ -8,10 +8,10 @@ h1: "Motorised zip screens for balconies"
 primary_keyword: "zip screens for balconies"
 secondary_keywords: ["motorised zip blinds", "balcony zip screen india", "outdoor zip blinds", "zip track blinds balcony", "balcony blinds for rain and pigeons"]
 category: "Motorised and smart|/in-en/blog/topic/motorised-and-smart/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-12
+updated: 2026-12-12
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/outdoor-blinds/, /in-en/motorised-blinds/, /in-en/blog/balcony-blinds-guide/, /in-en/blog/apartment-association-balcony-blind-rules/]

@@ -8,10 +8,10 @@ h1: "Wooden blinds in Indian homes: warmth, care and climate"
 primary_keyword: "wooden blinds india"
 secondary_keywords: ["wooden venetian blinds", "wooden blinds for living room", "are wooden blinds good in humid climate", "wooden blinds vs pvc blinds", "wooden blinds care"]
 category: "Style and Vastu|/in-en/blog/topic/style-and-vastu/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-04
+updated: 2026-12-04
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/wooden-blinds/, /in-en/pvc-blinds/, /in-en/venetian-blinds/, /in-en/blog/blinds-kerala-traditional-homes/]

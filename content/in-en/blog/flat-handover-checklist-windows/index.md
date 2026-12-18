@@ -8,10 +8,10 @@ h1: "Flat handover checklist: windows, frames and blinds"
 primary_keyword: "flat handover checklist windows"
 secondary_keywords: ["new flat inspection checklist india", "apartment handover checklist", "window inspection before possession", "snag list windows flat", "new home possession checklist"]
 category: "Homes and housewarming|/in-en/blog/topic/homes-and-housewarming/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-11
+updated: 2026-12-11
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blog/blinds-checklist-before-housewarming/, /in-en/blog/planning-blinds-for-a-new-home/, /in-en/blog/how-to-measure-windows-for-blinds-india/, /in-en/light-study/]

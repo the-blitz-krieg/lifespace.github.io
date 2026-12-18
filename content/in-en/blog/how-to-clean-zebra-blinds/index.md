@@ -8,10 +8,10 @@ h1: "How to clean zebra blinds at home"
 primary_keyword: "how to clean zebra blinds"
 secondary_keywords: ["zebra blinds washing", "zebra blinds cleaning", "clean day and night blinds", "zebra blinds maintenance"]
 category: "Care and maintenance|/in-en/blog/topic/care-and-maintenance/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-09
+updated: 2026-12-09
 reading_time: "5 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/zebra-blinds/, /in-en/warranty/, /in-en/blog/fungus-mould-on-blinds-monsoon/, /in-en/blog/pre-monsoon-checklist-windows-blinds/]

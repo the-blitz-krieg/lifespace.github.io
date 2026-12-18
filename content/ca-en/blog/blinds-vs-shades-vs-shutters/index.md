@@ -8,10 +8,10 @@ h1: "Blinds vs shades vs shutters: the real differences"
 primary_keyword: "blinds vs shades vs shutters"
 secondary_keywords: ["difference between blinds and shades", "shades vs blinds", "shutters vs blinds", "what are window shades", "are shutters better than blinds"]
 category: "Buying guides|/ca-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Liz"
+published: 2026-12-04
+updated: 2026-12-04
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/blinds/, /ca-en/cellular-shades/, /ca-en/shutters/, /ca-en/blog/how-to-choose-window-blinds/]

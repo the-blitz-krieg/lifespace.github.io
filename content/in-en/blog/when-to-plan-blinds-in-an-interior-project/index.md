@@ -8,10 +8,10 @@ h1: "When to bring blinds into your interior project"
 primary_keyword: "when to plan blinds interior design"
 secondary_keywords: ["interior design blinds timeline", "when to install blinds new home", "blinds and false ceiling", "interior project window treatments", "blinds before or after painting"]
 category: "Homes and housewarming|/in-en/blog/topic/homes-and-housewarming/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-04
+updated: 2026-12-04
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blog/smart-home-planning-where-blinds-fit/, /in-en/blog/flat-handover-checklist-windows/, /in-en/trade/, /in-en/how-it-works/]

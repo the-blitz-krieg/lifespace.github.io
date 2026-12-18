@@ -8,10 +8,10 @@ h1: "A designer's guide to specifying custom shades"
 primary_keyword: "specifying custom shades"
 secondary_keywords: ["window shade specification", "interior designer window treatments", "shade schedule template", "roller shade specification", "architect window covering spec"]
 category: "Projects and commercial|/ca-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Beth"
+published: 2026-12-02
+updated: 2026-12-04
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/trade/, /ca-en/commercial/, /ca-en/blog/what-goes-into-a-made-to-measure-blind/, /ca-en/blog/commercial-motorized-shading-guide/]

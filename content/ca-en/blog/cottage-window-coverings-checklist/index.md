@@ -8,10 +8,10 @@ h1: "Cottage window coverings: opening and closing checklist"
 primary_keyword: "cottage window coverings"
 secondary_keywords: ["closing cottage checklist", "opening cottage checklist", "cottage blinds", "cabin window treatments", "summer home blinds care"]
 category: "Care and repair|/ca-en/blog/topic/care-and-repair/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Philip"
+published: 2026-12-14
+updated: 2026-12-14
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/blog/blinds-for-coastal-homes-salt-air/, /ca-en/blog/mould-on-blinds/, /ca-en/motorized-blinds/, /ca-en/pei/cavendish/]

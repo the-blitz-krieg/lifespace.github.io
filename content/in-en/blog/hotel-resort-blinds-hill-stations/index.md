@@ -8,10 +8,10 @@ h1: "Hotel and resort blinds for Munnar, Coorg and Ooty"
 primary_keyword: "hotel blinds"
 secondary_keywords: ["resort window blinds", "hotel blackout blinds india", "homestay blinds", "resort curtains and blinds"]
 category: "Projects and commercial|/in-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: commercial projects lead}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-13
+updated: 2026-12-13
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/commercial/, /in-en/blackout-blinds/, /in-en/honeycomb-blinds/, /in-en/trade/]

@@ -8,10 +8,10 @@ h1: "How to measure windows for blinds (and when not to)"
 primary_keyword: "how to measure windows for blinds"
 secondary_keywords: ["how to measure for inside mount blinds", "how to measure for outside mount blinds", "how to measure for shades", "window measurements for blinds", "measuring old windows for blinds"]
 category: "Buying guides|/ca-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Philip"
+published: 2026-12-07
+updated: 2026-12-11
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/blog/inside-vs-outside-mount-blinds/, /ca-en/specialty-shape-blinds/, /ca-en/how-it-works/, /ca-en/light-study/]

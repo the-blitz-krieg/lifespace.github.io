@@ -8,10 +8,10 @@ h1: "Planning window coverings for a new build"
 primary_keyword: "window coverings for new construction"
 secondary_keywords: ["blinds for new build", "when to order blinds for a new house", "pre-wire motorized shades", "new home window treatments", "blinds new construction canada"]
 category: "Buying guides|/ca-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-12
+updated: 2026-12-12
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/motorized-blinds/, /ca-en/blog/battery-vs-hardwired-motorized-blinds/, /ca-en/how-it-works/, /ca-en/trade/]

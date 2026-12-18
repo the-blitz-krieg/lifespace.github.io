@@ -8,10 +8,10 @@ h1: "Dust-proof blinds: low-maintenance choices for Indian cities"
 primary_keyword: "dust proof blinds"
 secondary_keywords: ["low maintenance blinds", "easy to clean blinds", "blinds for dusty areas", "best blinds for dust india", "blinds that don't collect dust"]
 category: "Heat and monsoon|/in-en/blog/topic/heat-and-monsoon/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-13
+updated: 2026-12-13
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/roller-blinds/, /in-en/pvc-blinds/, /in-en/motorised-blinds/, /in-en/blog/how-to-clean-zebra-blinds/]

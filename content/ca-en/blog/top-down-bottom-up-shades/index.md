@@ -8,10 +8,10 @@ h1: "Top-down bottom-up shades: privacy for street-level rooms"
 primary_keyword: "top down bottom up shades"
 secondary_keywords: ["top down bottom up blinds", "privacy shades for front windows", "top down shades bathroom", "street facing window privacy", "top down bottom up cellular shades"]
 category: "Style and design|/ca-en/blog/topic/style-and-design/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-11
+updated: 2026-12-11
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/cellular-shades/, /ca-en/pleated-shades/, /ca-en/roman-shades/, /ca-en/blog/basement-window-blinds/]

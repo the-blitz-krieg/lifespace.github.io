@@ -8,10 +8,10 @@ h1: "The best window coverings for Atlantic Canada winters"
 primary_keyword: "best blinds for winter"
 secondary_keywords: ["best window coverings for cold weather", "winter blinds", "blinds for drafty windows", "insulated window coverings canada", "keep house warm windows"]
 category: "Energy and climate|/ca-en/blog/topic/energy-and-climate/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Mathew"
+published: 2026-12-03
+updated: 2026-12-03
 reading_time: "9 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/energy-efficient-blinds/, /ca-en/cellular-shades/, /ca-en/blog/do-blinds-reduce-heat-loss/, /ca-en/blog/window-condensation-and-blinds/]

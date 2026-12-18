@@ -8,10 +8,10 @@ h1: "Blackout vs dimout blinds: which does each room need?"
 primary_keyword: "blackout vs dimout blinds"
 secondary_keywords: ["dimout blinds", "what is dimout fabric", "blackout blinds for bedroom india", "dimout vs blackout curtains", "room darkening blinds india"]
 category: "Buying guides|/in-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-14
+updated: 2026-12-14
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blackout-blinds/, /in-en/roller-blinds/, /in-en/sunscreen-blinds/, /in-en/blog/best-blinds-for-bedroom-india/]

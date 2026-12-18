@@ -8,10 +8,10 @@ h1: "Nursery blinds: dark naps and safer windows for little ones"
 primary_keyword: "nursery blackout blinds"
 secondary_keywords: ["best blinds for nursery", "cordless blinds for baby room", "blackout shades for toddler room", "child safe window blinds", "how to make a nursery dark"]
 category: "Safety|/ca-en/blog/topic/safety/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Mathew"
+published: 2026-12-01
+updated: 2026-12-01
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/blackout-blinds/, /ca-en/cordless-blinds/, /ca-en/cellular-shades/]

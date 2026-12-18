@@ -8,10 +8,10 @@ h1: "Window treatment trends in India for 2027"
 primary_keyword: "window treatment trends india 2027"
 secondary_keywords: ["blinds trends 2027 india", "curtain and blinds trends", "modern window design india", "smart blinds trend india", "interior trends windows"]
 category: "Style and Vastu|/in-en/blog/topic/style-and-vastu/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-07
+updated: 2026-12-07
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/motorised-blinds/, /in-en/zebra-blinds/, /in-en/outdoor-blinds/, /in-en/blog/window-blinds-design-ideas/]

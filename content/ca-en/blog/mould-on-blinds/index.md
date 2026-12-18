@@ -8,10 +8,10 @@ h1: "Mould on blinds: prevention and cleaning in damp coastal homes"
 primary_keyword: "mould on blinds"
 secondary_keywords: ["how to clean mould off blinds", "mold on window blinds", "black spots on blinds", "prevent mould on blinds", "condensation mould window coverings"]
 category: "Care and repair|/ca-en/blog/topic/care-and-repair/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Thomas"
+published: 2026-12-15
+updated: 2026-12-15
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/faux-wood-blinds/, /ca-en/blog/window-condensation-and-blinds/, /ca-en/blog/blinds-for-allergies/, /ca-en/blog/how-to-clean-blinds/]

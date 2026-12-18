@@ -8,10 +8,10 @@ h1: "Are old blinds dangerous? When to replace corded blinds"
 primary_keyword: "replace old corded blinds"
 secondary_keywords: ["are old blinds dangerous", "corded blinds danger", "blind cord safety", "replace window blinds child safety", "old venetian blinds cords"]
 category: "Safety|/ca-en/blog/topic/safety/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-12
+updated: 2026-12-15
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/cordless-blinds/, /ca-en/motorized-blinds/, /ca-en/blog/cordless-blinds-guide/, /ca-en/blog/child-safe-window-coverings-checklist/]

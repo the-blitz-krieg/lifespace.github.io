@@ -8,10 +8,10 @@ h1: "Living room window coverings for big and picture windows"
 primary_keyword: "window coverings for large living room windows"
 secondary_keywords: ["blinds for picture windows", "large window blinds", "living room blinds ideas", "shades for big windows", "picture window treatments"]
 category: "Room by room|/ca-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Thomas"
+published: 2026-12-18
+updated: 2026-12-18
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/solar-shades/, /ca-en/cellular-shades/, /ca-en/motorized-blinds/, /ca-en/blog/layering-blinds-and-curtains/]

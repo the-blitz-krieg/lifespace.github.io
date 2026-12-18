@@ -8,10 +8,10 @@ h1: "Light-filtering, room-darkening or blackout: choosing by the hour"
 primary_keyword: "light filtering vs room darkening vs blackout"
 secondary_keywords: ["room darkening vs blackout", "light filtering shades", "what does room darkening mean", "blackout vs light filtering blinds", "blind fabric opacity"]
 category: "Buying guides|/ca-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Philip"
+published: 2026-12-18
+updated: 2026-12-18
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/blackout-blinds/, /ca-en/solar-shades/, /ca-en/blog/best-blinds-for-bedrooms/, /ca-en/blog/sheer-shades-vs-zebra-blinds/]

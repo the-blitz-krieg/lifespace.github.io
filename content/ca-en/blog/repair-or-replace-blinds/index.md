@@ -8,10 +8,10 @@ h1: "Repair or replace your blinds? A simple decision guide"
 primary_keyword: "repair or replace blinds"
 secondary_keywords: ["blind repair", "fix broken blinds", "shade repair", "when to replace window blinds", "broken cellular shade fix"]
 category: "Care and repair|/ca-en/blog/topic/care-and-repair/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-13
+updated: 2026-12-16
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/warranty/, /ca-en/blog/how-long-do-blinds-last/, /ca-en/blog/replace-old-corded-blinds/, /ca-en/contact/]

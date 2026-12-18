@@ -8,10 +8,10 @@ h1: "Blinds for coastal homes in Chennai, Kochi and Mangaluru"
 primary_keyword: "blinds for coastal homes"
 secondary_keywords: ["blinds for sea facing flat", "blinds for humid climate india", "rust proof blinds", "best blinds chennai coastal", "blinds kochi humidity"]
 category: "Heat and monsoon|/in-en/blog/topic/heat-and-monsoon/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-14
+updated: 2026-12-16
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/sunscreen-blinds/, /in-en/pvc-blinds/, /in-en/outdoor-blinds/, /in-en/blog/best-blinds-monsoon-humidity/]

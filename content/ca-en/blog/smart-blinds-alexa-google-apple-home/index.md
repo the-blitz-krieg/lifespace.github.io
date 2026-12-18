@@ -8,10 +8,10 @@ h1: "Smart blinds with Alexa, Google Home and Apple Home, explained"
 primary_keyword: "smart blinds alexa google home"
 secondary_keywords: ["blinds that work with alexa", "google home blinds", "apple homekit blinds", "smart shades canada", "voice controlled blinds"]
 category: "Motorized and smart|/ca-en/blog/topic/motorized-and-smart/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-09
+updated: 2026-12-13
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/motorized-blinds/, /ca-en/blog/battery-vs-hardwired-motorized-blinds/, /ca-en/blog/are-motorized-blinds-worth-it/]

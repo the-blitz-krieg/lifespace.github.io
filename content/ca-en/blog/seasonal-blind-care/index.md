@@ -8,8 +8,8 @@ h1: "Getting your blinds ready for winter and summer"
 primary_keyword: "seasonal blind care"
 secondary_keywords: ["prepare blinds for winter", "window coverings winter tips", "summer blinds tips", "blinds maintenance checklist", "fall home maintenance windows"]
 category: "Care and repair|/ca-en/blog/topic/care-and-repair/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
+author: "Liz"
+reviewed_by: "Thomas"
 published: 2026-12-08
 updated: 2026-12-08
 reading_time: "7 min"

@@ -8,10 +8,10 @@ h1: "Best blinds for heat: keeping west-facing rooms cool"
 primary_keyword: "blinds to reduce heat"
 secondary_keywords: ["heat reducing blinds", "best blinds for summer", "blinds for west facing windows", "sun blocking blinds", "blinds to keep room cool india"]
 category: "Heat and monsoon|/in-en/blog/topic/heat-and-monsoon/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-01
+updated: 2026-12-01
 reading_time: "9 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/sunscreen-blinds/, /in-en/honeycomb-blinds/, /in-en/blackout-blinds/, /in-en/blog/do-blinds-keep-rooms-cooler/]

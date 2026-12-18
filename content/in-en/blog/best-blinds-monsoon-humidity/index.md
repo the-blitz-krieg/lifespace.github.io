@@ -8,10 +8,10 @@ h1: "Best blinds for the monsoon and high humidity"
 primary_keyword: "blinds for humid climate"
 secondary_keywords: ["monsoon blinds", "waterproof blinds", "blinds for rainy season", "fungus resistant blinds", "blinds for coastal homes"]
 category: "Heat and monsoon|/in-en/blog/topic/heat-and-monsoon/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-10
+updated: 2026-12-10
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/pvc-blinds/, /in-en/outdoor-blinds/, /in-en/blog/fungus-mould-on-blinds-monsoon/, /in-en/blog/monsoon-blinds-kerala-balconies/]

@@ -8,10 +8,10 @@ h1: "Festival cleaning for Diwali, Onam and Pongal: the blinds edition"
 primary_keyword: "festival cleaning blinds"
 secondary_keywords: ["diwali cleaning tips blinds", "onam house cleaning", "how to clean blinds before diwali", "pongal home cleaning", "deep cleaning window blinds"]
 category: "Care and maintenance|/in-en/blog/topic/care-and-maintenance/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-03
+updated: 2026-12-03
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blog/how-to-clean-zebra-blinds/, /in-en/blog/clean-bamboo-chick-blinds/, /in-en/blog/dust-proof-blinds/, /in-en/blog/fungus-mould-on-blinds-monsoon/]

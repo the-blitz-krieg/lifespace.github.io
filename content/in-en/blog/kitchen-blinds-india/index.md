@@ -8,10 +8,10 @@ h1: "Kitchen blinds that survive steam, oil and spice"
 primary_keyword: "kitchen blinds"
 secondary_keywords: ["best blinds for kitchen india", "kitchen window blinds waterproof", "pvc blinds for kitchen", "easy clean kitchen blinds", "kitchen window covering ideas india"]
 category: "Room by room|/in-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-15
+updated: 2026-12-15
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/pvc-blinds/, /in-en/venetian-blinds/, /in-en/roller-blinds/, /in-en/blog/dust-proof-blinds/]

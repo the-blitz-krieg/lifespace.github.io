@@ -8,10 +8,10 @@ h1: "Smart blind schedules that save energy and sleep"
 primary_keyword: "smart blind schedules"
 secondary_keywords: ["motorized blinds schedule", "automatic blinds sunrise sunset", "smart shades energy", "blinds open automatically morning", "best time to close blinds"]
 category: "Motorized and smart|/ca-en/blog/topic/motorized-and-smart/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-02
+updated: 2026-12-06
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/motorized-blinds/, /ca-en/blog/smart-blinds-alexa-google-apple-home/, /ca-en/blog/heat-pumps-and-window-coverings/, /ca-en/blog/motorized-blinds-high-windows/]

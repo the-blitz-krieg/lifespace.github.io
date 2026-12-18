@@ -8,10 +8,10 @@ h1: "Office blinds for IT parks: glare, heat and facade rules"
 primary_keyword: "office blinds"
 secondary_keywords: ["blinds for office windows", "office window blinds", "it park office blinds", "sunscreen blinds for office"]
 category: "Projects and commercial|/in-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: commercial projects lead}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-06
+updated: 2026-12-06
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/commercial/, /in-en/sunscreen-blinds/, /in-en/vertical-blinds/, /in-en/blog/vertical-vs-venetian-blinds-office/]

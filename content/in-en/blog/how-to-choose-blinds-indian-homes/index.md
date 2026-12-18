@@ -8,10 +8,10 @@ h1: "How to choose window blinds for Indian homes: a room-by-hour guide"
 primary_keyword: "how to choose blinds"
 secondary_keywords: ["best blinds for home india", "types of blinds", "which blinds are best for home", "blinds buying guide india", "blinds for flat"]
 category: "Buying guides|/in-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-01
+updated: 2026-12-02
 reading_time: "9 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blinds/, /in-en/light-study/, /in-en/blog/types-of-window-blinds-india/, /in-en/how-it-works/]

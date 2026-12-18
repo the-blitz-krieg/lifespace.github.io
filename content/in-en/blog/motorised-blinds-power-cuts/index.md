@@ -8,10 +8,10 @@ h1: "Motorised blinds and power cuts: battery, wired and inverter options"
 primary_keyword: "motorised blinds power cut"
 secondary_keywords: ["battery operated blinds", "rechargeable motorised blinds", "motorised blinds inverter", "do motorised blinds work without electricity", "solar motorised blinds"]
 category: "Motorised and smart|/in-en/blog/topic/motorised-and-smart/"
-author: "{{AUTHOR: LifeSpace motorisation specialist, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-16
+updated: 2026-12-16
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/motorised-blinds/, /in-en/blog/are-motorised-blinds-worth-it-india/]

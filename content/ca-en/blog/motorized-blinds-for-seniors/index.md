@@ -8,10 +8,10 @@ h1: "Motorized blinds for seniors: easier windows, safer homes"
 primary_keyword: "motorized blinds for seniors"
 secondary_keywords: ["blinds for elderly parents", "easy to use blinds for seniors", "remote control blinds for arthritis", "aging in place window coverings", "motorized shades accessibility"]
 category: "Motorized and smart|/ca-en/blog/topic/motorized-and-smart/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Liz"
+published: 2026-12-16
+updated: 2026-12-18
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/motorized-blinds/, /ca-en/blog/smart-blinds-alexa-google-apple-home/, /ca-en/blog/battery-vs-hardwired-motorized-blinds/]

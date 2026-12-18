@@ -8,10 +8,10 @@ h1: "Blinds for gated community homes: uniform facades and privacy"
 primary_keyword: "blinds for gated community homes"
 secondary_keywords: ["gated community window rules", "uniform facade blinds", "villa community blinds india", "privacy blinds facing neighbours", "association approved blinds"]
 category: "Homes and housewarming|/in-en/blog/topic/homes-and-housewarming/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-06
+updated: 2026-12-06
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/zebra-blinds/, /in-en/outdoor-blinds/, /in-en/blog/apartment-association-balcony-blind-rules/, /in-en/blog/villa-window-treatments/]

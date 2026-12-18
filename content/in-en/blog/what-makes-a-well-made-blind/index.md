@@ -8,10 +8,10 @@ h1: "What makes a well-made blind in an Indian home"
 primary_keyword: "best quality blinds india"
 secondary_keywords: ["blinds quality checklist", "how long do blinds last india", "blinds that last in monsoon", "good quality zebra blinds"]
 category: "Craft and materials|/in-en/blog/topic/craft-and-materials/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-10
+updated: 2026-12-10
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blinds/, /in-en/light-study/, /in-en/blog/inside-your-light-plan/]

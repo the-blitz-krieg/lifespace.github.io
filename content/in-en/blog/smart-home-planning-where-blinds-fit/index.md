@@ -8,10 +8,10 @@ h1: "Smart home planning: where blinds fit"
 primary_keyword: "smart home planning blinds"
 secondary_keywords: ["smart blinds india", "motorised blinds wiring", "home automation blinds india", "smart home new flat planning", "automated blinds and curtains india"]
 category: "Motorised and smart|/in-en/blog/topic/motorised-and-smart/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-13
+updated: 2026-12-13
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/motorised-blinds/, /in-en/blog/motorised-blinds-power-cuts/, /in-en/blog/are-motorised-blinds-worth-it-india/, /in-en/blog/alexa-google-home-blinds-india/]

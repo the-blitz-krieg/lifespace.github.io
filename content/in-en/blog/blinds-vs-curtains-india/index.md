@@ -8,10 +8,10 @@ h1: "Blinds vs curtains: which works better in Indian weather?"
 primary_keyword: "blinds vs curtains"
 secondary_keywords: ["blinds or curtains for living room", "are blinds better than curtains", "curtains or blinds for bedroom", "blinds vs curtains pros and cons"]
 category: "Buying guides|/in-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
+author: "Liz"
+reviewed_by: "Thomas"
 published: 2026-12-06
-updated: 2026-12-08
+updated: 2026-12-06
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blinds/, /in-en/blog/layering-blinds-and-curtains-india/, /in-en/blog/types-of-window-blinds-india/]

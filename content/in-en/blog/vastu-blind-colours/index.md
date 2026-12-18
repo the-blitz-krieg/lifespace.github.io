@@ -8,10 +8,10 @@ h1: "Blind colours and Vastu: what tradition suggests and what works"
 primary_keyword: "vastu colours for blinds"
 secondary_keywords: ["vastu colours for curtains", "vastu window colour direction", "blinds colour as per vastu", "vastu bedroom curtain colour", "vastu living room colours"]
 category: "Style and Vastu|/in-en/blog/topic/style-and-vastu/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-16
+updated: 2026-12-16
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/zebra-blinds/, /in-en/roller-blinds/, /in-en/roman-blinds/, /in-en/blog/window-blinds-design-ideas/]

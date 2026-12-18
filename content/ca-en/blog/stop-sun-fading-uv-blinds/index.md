@@ -8,10 +8,10 @@ h1: "How to stop sun fading on floors and furniture"
 primary_keyword: "how to stop sun fading furniture"
 secondary_keywords: ["uv blocking blinds", "prevent hardwood floor fading", "blinds to protect furniture from sun", "sun damage rugs windows", "solar shades uv protection"]
 category: "Energy and climate|/ca-en/blog/topic/energy-and-climate/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-06
+updated: 2026-12-06
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/solar-shades/, /ca-en/motorized-blinds/, /ca-en/cellular-shades/, /ca-en/blog/window-coverings-heritage-homes/]

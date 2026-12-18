@@ -8,10 +8,10 @@ h1: "Furnishing a Kerala home from abroad: a guide to blinds"
 primary_keyword: "nri home interiors kerala"
 secondary_keywords: ["nri blinds kerala", "blinds for nri homes", "furnishing home in kerala from abroad", "nri house kerala interiors"]
 category: "Homes and housewarming|/in-en/blog/topic/homes-and-housewarming/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-04
+updated: 2026-12-04
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/about/, /in-en/kl/, /in-en/light-study/, /in-en/motorised-blinds/]

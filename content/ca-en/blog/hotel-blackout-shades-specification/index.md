@@ -8,10 +8,10 @@ h1: "Hotel blackout shades: a specification guide for owners"
 primary_keyword: "hotel blackout shades"
 secondary_keywords: ["hotel window shades specification", "blackout shades for hotels canada", "dual roller shades hotel", "motel blackout blinds", "hospitality window coverings"]
 category: "Projects and commercial|/ca-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace commercial consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Philip"
+published: 2026-12-16
+updated: 2026-12-16
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/commercial/, /ca-en/blackout-blinds/, /ca-en/motorized-blinds/]

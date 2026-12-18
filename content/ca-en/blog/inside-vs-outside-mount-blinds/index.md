@@ -8,10 +8,10 @@ h1: "Inside vs outside mount blinds: how to choose for each window"
 primary_keyword: "inside vs outside mount blinds"
 secondary_keywords: ["inside mount or outside mount", "outside mount blinds light gaps", "inside mount blinds depth", "blinds for casement windows with crank", "how to mount blinds"]
 category: "Buying guides|/ca-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Thomas"
+published: 2026-12-09
+updated: 2026-12-09
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/blinds/, /ca-en/blackout-blinds/, /ca-en/blog/how-to-choose-window-blinds/]

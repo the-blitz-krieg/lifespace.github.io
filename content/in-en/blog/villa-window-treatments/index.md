@@ -8,10 +8,10 @@ h1: "Villa window treatments: double heights, courtyards and sit-outs"
 primary_keyword: "villa window treatments"
 secondary_keywords: ["blinds for villa", "villa curtains and blinds", "luxury villa window design", "independent house blinds india", "villa interior window ideas"]
 category: "Homes and housewarming|/in-en/blog/topic/homes-and-housewarming/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-09
+updated: 2026-12-12
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/motorised-blinds/, /in-en/outdoor-blinds/, /in-en/blog/motorised-blinds-double-height-windows/, /in-en/blog/skylight-and-glass-roof-blinds/]

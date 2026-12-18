@@ -8,10 +8,10 @@ h1: "Bathroom blinds: waterproof options that last"
 primary_keyword: "waterproof bathroom blinds"
 secondary_keywords: ["bathroom window blinds india", "pvc blinds for bathroom", "best blinds for bathroom privacy", "moisture resistant blinds", "bathroom ventilator window blinds"]
 category: "Room by room|/in-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-16
+updated: 2026-12-16
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/pvc-blinds/, /in-en/venetian-blinds/, /in-en/roller-blinds/, /in-en/blog/fungus-mould-on-blinds-monsoon/]

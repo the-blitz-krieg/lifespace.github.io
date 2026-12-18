@@ -8,10 +8,10 @@ h1: "Do blinds really reduce heat loss? What the evidence says"
 primary_keyword: "do blinds reduce heat loss"
 secondary_keywords: ["do cellular shades save energy", "window coverings energy savings", "do blinds keep heat in", "aerc rating window coverings", "blinds heat loss study"]
 category: "Energy and climate|/ca-en/blog/topic/energy-and-climate/"
-author: "{{AUTHOR: LifeSpace product engineer, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Thomas"
+published: 2026-12-09
+updated: 2026-12-09
 reading_time: "9 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/energy-efficient-blinds/, /ca-en/cellular-shades/, /ca-en/blog/cellular-shades-vs-blinds/]

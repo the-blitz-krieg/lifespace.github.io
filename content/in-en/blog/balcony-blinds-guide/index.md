@@ -8,10 +8,10 @@ h1: "Balcony blinds: privacy, rain and sun without losing the breeze"
 primary_keyword: "balcony blinds"
 secondary_keywords: ["blinds for balcony", "balcony blinds for rain", "balcony privacy blinds", "outdoor blinds for balcony", "balcony zip screen", "balcony chick blinds"]
 category: "Room by room|/in-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-03
+updated: 2026-12-07
 reading_time: "9 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/outdoor-blinds/, /in-en/bamboo-chick-blinds/, /in-en/blog/bamboo-vs-pvc-chick-blinds/, /in-en/blog/apartment-association-balcony-blind-rules/]

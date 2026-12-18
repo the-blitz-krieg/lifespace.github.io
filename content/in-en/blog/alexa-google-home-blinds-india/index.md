@@ -8,10 +8,10 @@ h1: "Alexa and Google Home blinds: setting up smart blinds in India"
 primary_keyword: "alexa blinds india"
 secondary_keywords: ["google home blinds", "smart blinds alexa", "voice controlled blinds india", "alexa compatible blinds", "smart curtain blinds google assistant"]
 category: "Motorised and smart|/in-en/blog/topic/motorised-and-smart/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-17
+updated: 2026-12-18
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/motorised-blinds/, /in-en/blog/smart-home-planning-where-blinds-fit/, /in-en/blog/motorised-blinds-power-cuts/, /in-en/blog/are-motorised-blinds-worth-it-india/]

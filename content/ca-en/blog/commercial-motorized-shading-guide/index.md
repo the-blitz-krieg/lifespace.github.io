@@ -8,10 +8,10 @@ h1: "Motorized shading for commercial buildings: controls, BMS and what to ask"
 primary_keyword: "commercial motorized shades"
 secondary_keywords: ["motorized shades BMS integration", "automated shading office", "commercial shade control systems", "BACnet shades", "daylight shading control"]
 category: "Projects and commercial|/ca-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Mathew"
+published: 2026-12-16
+updated: 2026-12-16
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/commercial/, /ca-en/solar-shades/, /ca-en/blog/office-solar-shades-glare/, /ca-en/blog/designers-guide-specifying-shades/]

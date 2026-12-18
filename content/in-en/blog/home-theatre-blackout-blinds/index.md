@@ -8,10 +8,10 @@ h1: "Motorised blackout blinds for home theatres"
 primary_keyword: "home theatre blackout blinds"
 secondary_keywords: ["blackout blinds for home theatre", "media room blinds", "motorised blackout blinds india", "how to make room completely dark for projector", "home theatre curtains vs blinds"]
 category: "Motorised and smart|/in-en/blog/topic/motorised-and-smart/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-11
+updated: 2026-12-11
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blackout-blinds/, /in-en/motorised-blinds/, /in-en/blog/blackout-vs-dimout-blinds/, /in-en/blog/smart-home-planning-where-blinds-fit/]

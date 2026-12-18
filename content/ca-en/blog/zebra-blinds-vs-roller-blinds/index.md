@@ -8,10 +8,10 @@ h1: "Zebra blinds vs roller blinds: which suits your home?"
 primary_keyword: "zebra blinds vs roller blinds"
 secondary_keywords: ["zebra or roller blinds", "difference between zebra and roller blinds", "are zebra blinds worth it", "zebra blinds pros and cons", "roller blinds vs zebra blinds canada"]
 category: "Buying guides|/ca-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
+author: "Philip"
+reviewed_by: "Beth"
 published: 2026-12-06
-updated: 2026-12-08
+updated: 2026-12-06
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/zebra-blinds/, /ca-en/roller-blinds/, /ca-en/blog/how-to-choose-window-blinds/]

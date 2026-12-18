@@ -8,10 +8,10 @@ h1: "Printed and custom-design blinds: when they work"
 primary_keyword: "printed blinds"
 secondary_keywords: ["custom printed roller blinds", "photo blinds india", "designer printed blinds", "kids room printed blinds", "logo printed blinds office"]
 category: "Style and Vastu|/in-en/blog/topic/style-and-vastu/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-04
+updated: 2026-12-04
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/roller-blinds/, /in-en/blackout-blinds/, /in-en/commercial/, /in-en/blog/kids-room-blinds/]

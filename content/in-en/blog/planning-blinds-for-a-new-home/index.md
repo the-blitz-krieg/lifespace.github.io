@@ -8,10 +8,10 @@ h1: "Planning blinds for a new home, room by room"
 primary_keyword: "blinds for new home"
 secondary_keywords: ["blinds for 3bhk flat", "blinds for new flat", "blinds for villa", "window blinds planning", "blinds before housewarming"]
 category: "Homes and housewarming|/in-en/blog/topic/homes-and-housewarming/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-18
+updated: 2026-12-18
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/light-study/, /in-en/blog/blinds-checklist-before-housewarming/, /in-en/blog/balcony-blinds-guide/]

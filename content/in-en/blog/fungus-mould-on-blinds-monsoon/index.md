@@ -8,10 +8,10 @@ h1: "Fungus and mould on blinds in the monsoon: prevention and fixes"
 primary_keyword: "fungus on blinds"
 secondary_keywords: ["mould on blinds", "black spots on blinds", "blinds fungus monsoon", "how to remove mould from blinds"]
 category: "Care and maintenance|/in-en/blog/topic/care-and-maintenance/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-17
+updated: 2026-12-17
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/pvc-blinds/, /in-en/roller-blinds/, /in-en/bamboo-chick-blinds/, /in-en/blog/best-blinds-monsoon-humidity/]

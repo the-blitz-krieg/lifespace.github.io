@@ -8,10 +8,10 @@ h1: "Skylights, courtyards and glass roofs: keeping light, losing heat"
 primary_keyword: "skylight blinds"
 secondary_keywords: ["glass roof blinds", "courtyard roof shade", "nadumuttam glass roof heat", "atrium blinds india", "motorised skylight blinds"]
 category: "Heat and monsoon|/in-en/blog/topic/heat-and-monsoon/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-15
+updated: 2026-12-15
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/motorised-blinds/, /in-en/honeycomb-blinds/, /in-en/outdoor-blinds/, /in-en/blog/villa-window-treatments/]

@@ -506,8 +506,11 @@ def tpl_post(ctx):
     a_html = inline(author, ctx.site, ctx.marks)
     r_html = inline(reviewer, ctx.site, ctx.marks) if reviewer else ''
     rt = str(pg.fm.get('reading_time', '')).replace(' min', '')
+    pub = str(pg.fm.get('published', ''))
     meta = (f'<p class="meta"><span>By {a_html}</span>' + (f'<span>Reviewed by {r_html}</span>' if r_html else '') +
-            f'<span>Updated <time datetime="{pg.updated}">{esc(ctx.fmt_date(pg.updated))}</time></span><span>{rt} min read</span></p>')
+            (f'<span>Published <time datetime="{pub}">{esc(ctx.fmt_date(pub))}</time></span>' if pub else '') +
+            (f'<span>Updated <time datetime="{pg.updated}">{esc(ctx.fmt_date(pg.updated))}</time></span>' if str(pg.updated) != pub else '') +
+            f'<span>{rt} min read</span></p>')
     head = (f'<section class="ph post-h" aria-labelledby="h1"><div class="wrap">{crumbs_html(ctx)}<p class="stamp"><a href="{esc(cu)}">{esc(cl)}</a></p>'
             f'<h1 id="h1">{esc(smart(pg.h1))}</h1>{meta}</div></section>')
     body = []
@@ -944,7 +947,7 @@ def ld_graph(ctx):
     if pg.type == 'blog':
         rv = pg.fm.get('reviewed_by', '')
         if rv and '{{' not in rv:
-            node['reviewedBy'] = {'@type': 'Person', 'name': rv}
+            node['reviewedBy'] = {'@type': 'Person', 'name': rv, 'worksFor': {'@id': org_id}}
             node['lastReviewed'] = pg.updated
     g.append(node)
     cl = crumbs_list(ctx)
@@ -965,7 +968,7 @@ def ld_graph(ctx):
         bp = {'@type': 'BlogPosting', '@id': url + '#article', 'headline': smart(pg.h1), 'description': smart(pg.meta),
               'datePublished': str(pg.fm.get('published', '')), 'dateModified': pg.updated, 'publisher': {'@id': org_id},
               'mainEntityOfPage': {'@id': url + '#webpage'}, 'articleSection': pg.fm['category'].split('|')[0], 'inLanguage': pg.locale,
-              'author': ({'@type': 'Person', 'name': au} if au and '{{' not in au else {'@id': org_id})}
+              'author': ({'@type': 'Person', 'name': au, 'worksFor': {'@id': org_id}} if au and '{{' not in au else {'@id': org_id})}
         g.append(bp)
     if 'Blog' in sl:
         g.append({'@type': 'Blog', '@id': url + '#blog', 'name': smart(pg.h1), 'publisher': {'@id': org_id}, 'url': url,

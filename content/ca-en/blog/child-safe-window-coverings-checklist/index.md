@@ -8,10 +8,10 @@ h1: "Child-safe window coverings: a checklist for new parents"
 primary_keyword: "child safe window coverings"
 secondary_keywords: ["baby proofing blinds", "window blind safety checklist", "childproof window coverings", "nursery window safety", "blind cord safety for toddlers"]
 category: "Safety|/ca-en/blog/topic/safety/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Thomas"
+published: 2026-12-02
+updated: 2026-12-02
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/cordless-blinds/, /ca-en/blog/nursery-blinds-blackout-safety/, /ca-en/blog/replace-old-corded-blinds/, /ca-en/motorized-blinds/]

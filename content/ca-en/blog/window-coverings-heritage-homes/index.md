@@ -8,10 +8,10 @@ h1: "Window coverings for heritage homes in Atlantic Canada"
 primary_keyword: "window coverings for heritage homes"
 secondary_keywords: ["blinds for old houses", "heritage home window treatments", "blinds for historic homes", "window coverings victorian house", "shades for old windows"]
 category: "Style and design|/ca-en/blog/topic/style-and-design/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-04
+updated: 2026-12-07
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/roman-shades/, /ca-en/cellular-shades/, /ca-en/shutters/, /ca-en/ns/lunenburg/]

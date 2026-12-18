@@ -8,10 +8,10 @@ h1: "Blind repair: fixing chains, cords and motors"
 primary_keyword: "blinds repair"
 secondary_keywords: ["roller blind chain repair", "zebra blind not working", "motorised blind not working", "blind chain slipping", "venetian blind repair"]
 category: "Care and maintenance|/in-en/blog/topic/care-and-maintenance/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-05
+updated: 2026-12-05
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/warranty/, /in-en/blog/how-long-do-blinds-last-india/, /in-en/blog/blind-mechanisms-explained/, /in-en/contact/]

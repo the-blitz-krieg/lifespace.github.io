@@ -8,10 +8,10 @@ h1: "Blind and shade fabrics explained: weave, openness and backing"
 primary_keyword: "shade fabrics explained"
 secondary_keywords: ["window shade fabric types", "solar shade openness", "cellular shade fabric", "blackout lining roman shades", "best fabric for window shades"]
 category: "Craft and materials|/ca-en/blog/topic/craft-and-materials/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Beth"
+published: 2026-12-12
+updated: 2026-12-16
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/solar-shades/, /ca-en/cellular-shades/, /ca-en/roman-shades/, /ca-en/blog/light-filtering-vs-room-darkening-vs-blackout/]

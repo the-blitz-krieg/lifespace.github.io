@@ -8,10 +8,10 @@ h1: "Best blinds for bedrooms: sleeping through a 5:30 a.m. June sunrise"
 primary_keyword: "best blinds for bedroom"
 secondary_keywords: ["blackout blinds bedroom", "bedroom window coverings", "how to make a bedroom completely dark", "room darkening vs blackout", "best blinds for sleep"]
 category: "Room by room|/ca-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Mathew"
+published: 2026-12-07
+updated: 2026-12-07
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/blackout-blinds/, /ca-en/cellular-shades/, /ca-en/blog/nursery-blinds-blackout-safety/]

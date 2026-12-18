@@ -8,10 +8,10 @@ h1: "Homestay window treatments: durability, darkness and guest comfort"
 primary_keyword: "homestay window treatments"
 secondary_keywords: ["blinds for homestay", "homestay room blackout", "guest room blinds", "kerala homestay interiors", "boutique homestay design"]
 category: "Projects and commercial|/in-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-11
+updated: 2026-12-11
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blackout-blinds/, /in-en/commercial/, /in-en/blog/hotel-resort-blinds-hill-stations/, /in-en/outdoor-blinds/]

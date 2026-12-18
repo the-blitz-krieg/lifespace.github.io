@@ -8,10 +8,10 @@ h1: "Home office blinds: how to beat screen glare"
 primary_keyword: "home office blinds for glare"
 secondary_keywords: ["best blinds for home office", "reduce glare on computer screen window", "solar shades for office", "window glare computer screen", "home office window treatments"]
 category: "Room by room|/ca-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Thomas"
+published: 2026-12-02
+updated: 2026-12-02
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/solar-shades/, /ca-en/blog/office-solar-shades-glare/, /ca-en/roller-blinds/, /ca-en/venetian-blinds/]

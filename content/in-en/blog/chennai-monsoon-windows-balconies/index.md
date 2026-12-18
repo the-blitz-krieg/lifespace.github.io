@@ -8,10 +8,10 @@ h1: "Chennai's northeast monsoon: preparing windows and balconies"
 primary_keyword: "chennai northeast monsoon home preparation"
 secondary_keywords: ["monsoon preparation chennai flat", "balcony blinds for rain chennai", "northeast monsoon windows", "rain protection balcony chennai", "monsoon blinds chennai"]
 category: "Heat and monsoon|/in-en/blog/topic/heat-and-monsoon/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-01
+updated: 2026-12-01
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/outdoor-blinds/, /in-en/tn/chennai/, /in-en/blog/pre-monsoon-checklist-windows-blinds/, /in-en/blog/fungus-mould-on-blinds-monsoon/]

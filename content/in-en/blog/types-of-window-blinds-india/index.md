@@ -8,10 +8,10 @@ h1: "Types of window blinds in India: the complete guide"
 primary_keyword: "types of blinds"
 secondary_keywords: ["types of window blinds", "different types of blinds", "which type of blinds is best", "window blinds names"]
 category: "Buying guides|/in-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-02
+updated: 2026-12-06
 reading_time: "11 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blinds/, /in-en/how-it-works/, /in-en/blog/how-to-choose-blinds-indian-homes/]

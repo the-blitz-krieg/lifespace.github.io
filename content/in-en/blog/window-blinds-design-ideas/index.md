@@ -8,9 +8,9 @@ h1: "Window blind designs for modern Indian homes"
 primary_keyword: "window blinds design ideas"
 secondary_keywords: ["modern window blinds design india", "living room blinds design", "bedroom blinds design ideas", "stylish window blinds", "blinds design for home"]
 category: "Style and Vastu|/in-en/blog/topic/style-and-vastu/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-04
 updated: 2026-12-08
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]

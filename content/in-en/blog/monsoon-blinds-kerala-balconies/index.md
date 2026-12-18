@@ -8,10 +8,10 @@ h1: "Monsoon blinds for Kerala balconies and sit-outs"
 primary_keyword: "monsoon blinds kerala"
 secondary_keywords: ["sit out blinds", "balcony rain blinds kerala", "zip screen kerala", "monsoon blinds for balcony"]
 category: "Heat and monsoon|/in-en/blog/topic/heat-and-monsoon/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-11
+updated: 2026-12-11
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/outdoor-blinds/, /in-en/bamboo-chick-blinds/, /in-en/kl/, /in-en/blog/pre-monsoon-checklist-windows-blinds/]

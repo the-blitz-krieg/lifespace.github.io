@@ -8,10 +8,10 @@ h1: "Inside your Light Plan: what every window gets"
 primary_keyword: "window covering plan"
 secondary_keywords: ["light plan", "custom blinds proposal", "what to expect custom blinds", "window treatment plan", "in-home blinds design visit"]
 category: "Craft and materials|/ca-en/blog/topic/craft-and-materials/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Beth"
+published: 2026-12-01
+updated: 2026-12-04
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/light-study/, /ca-en/how-it-works/, /ca-en/warranty/, /ca-en/blog/what-goes-into-a-made-to-measure-blind/]

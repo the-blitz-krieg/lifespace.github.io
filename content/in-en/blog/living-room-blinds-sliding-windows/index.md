@@ -8,8 +8,8 @@ h1: "Living room blinds for large sliding windows"
 primary_keyword: "blinds for sliding windows"
 secondary_keywords: ["living room blinds india", "blinds for large windows living room", "sliding window blinds", "zebra blinds living room", "blinds for upvc sliding windows"]
 category: "Room by room|/in-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
+author: "Philip"
+reviewed_by: "Beth"
 published: 2026-12-08
 updated: 2026-12-08
 reading_time: "6 min"

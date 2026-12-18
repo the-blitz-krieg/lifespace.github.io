@@ -8,10 +8,10 @@ h1: "How long do blinds last in India? Lifespan by type and climate"
 primary_keyword: "how long do blinds last"
 secondary_keywords: ["blinds lifespan india", "when to replace blinds", "do blinds fade in sun", "blinds durability humidity", "how to make blinds last longer"]
 category: "Care and maintenance|/in-en/blog/topic/care-and-maintenance/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-07
+updated: 2026-12-07
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/warranty/, /in-en/blog/blinds-repair-guide-india/, /in-en/blog/fungus-mould-on-blinds-monsoon/, /in-en/blog/dust-proof-blinds/]

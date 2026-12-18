@@ -8,10 +8,10 @@ h1: "How to keep a house cool in an Atlantic summer heatwave"
 primary_keyword: "how to keep house cool in summer"
 secondary_keywords: ["keep house cool heatwave", "blinds to keep house cool", "best blinds for heat", "keep upstairs cool summer", "block sun heat windows"]
 category: "Energy and climate|/ca-en/blog/topic/energy-and-climate/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Mathew"
+published: 2026-12-17
+updated: 2026-12-18
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/solar-shades/, /ca-en/cellular-shades/, /ca-en/outdoor-shades/, /ca-en/blog/heat-pumps-and-window-coverings/]

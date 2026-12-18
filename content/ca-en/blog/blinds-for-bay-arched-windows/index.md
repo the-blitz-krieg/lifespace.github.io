@@ -8,9 +8,9 @@ h1: "Bay windows, arches and odd shapes: covering tricky windows"
 primary_keyword: "blinds for bay windows"
 secondary_keywords: ["arched window blinds", "blinds for odd shaped windows", "bay window shades", "angled window coverings", "specialty shape blinds"]
 category: "Style and design|/ca-en/blog/topic/style-and-design/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
+author: "Philip"
+reviewed_by: "Liz"
+published: 2026-12-03
 updated: 2026-12-08
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]

@@ -8,10 +8,10 @@ h1: "Best blinds for bedrooms: blackout, heat and privacy"
 primary_keyword: "best blinds for bedroom"
 secondary_keywords: ["blackout blinds for bedroom india", "bedroom window blinds", "blinds for bedroom privacy", "best blinds for sleep india", "bedroom blinds heat"]
 category: "Room by room|/in-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-07
+updated: 2026-12-07
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blackout-blinds/, /in-en/honeycomb-blinds/, /in-en/roller-blinds/, /in-en/blog/blackout-vs-dimout-blinds/]

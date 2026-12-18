@@ -8,10 +8,10 @@ h1: "Cellular shades vs blinds: which keeps a home warmer?"
 primary_keyword: "cellular shades vs blinds"
 secondary_keywords: ["are cellular shades worth it", "honeycomb blinds vs blinds", "warmest window coverings", "cellular shades pros and cons", "cellular shades vs roller blinds"]
 category: "Buying guides|/ca-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Mathew"
+published: 2026-12-10
+updated: 2026-12-10
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/cellular-shades/, /ca-en/energy-efficient-blinds/, /ca-en/blog/do-blinds-reduce-heat-loss/]

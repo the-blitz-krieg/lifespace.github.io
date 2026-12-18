@@ -8,10 +8,10 @@ h1: "Plantation shutters: a guide for Atlantic Canadian homes"
 primary_keyword: "plantation shutters"
 secondary_keywords: ["plantation shutters canada", "california shutters", "vinyl vs wood shutters", "are plantation shutters worth it", "interior shutters"]
 category: "Craft and materials|/ca-en/blog/topic/craft-and-materials/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-09
+updated: 2026-12-09
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/shutters/, /ca-en/blog/what-goes-into-a-made-to-measure-blind/, /ca-en/specialty-shape-blinds/]

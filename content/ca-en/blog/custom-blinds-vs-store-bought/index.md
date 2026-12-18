@@ -8,10 +8,10 @@ h1: "Custom blinds vs store-bought: what's actually different?"
 primary_keyword: "custom blinds vs store bought"
 secondary_keywords: ["are custom blinds worth it", "made to measure vs ready made blinds", "custom blinds canada"]
 category: "Buying guides|/ca-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Liz"
+published: 2026-12-17
+updated: 2026-12-17
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/blinds/, /ca-en/how-it-works/, /ca-en/blog/what-goes-into-a-made-to-measure-blind/]

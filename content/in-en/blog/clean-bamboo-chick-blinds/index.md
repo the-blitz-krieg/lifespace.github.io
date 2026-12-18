@@ -8,10 +8,10 @@ h1: "How to clean bamboo and chick blinds"
 primary_keyword: "clean bamboo blinds"
 secondary_keywords: ["chick blinds cleaning", "how to clean pvc chick blinds", "bamboo blinds care", "chik blinds maintenance"]
 category: "Care and maintenance|/in-en/blog/topic/care-and-maintenance/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-06
+updated: 2026-12-06
 reading_time: "5 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/bamboo-chick-blinds/, /in-en/blog/bamboo-vs-pvc-chick-blinds/, /in-en/blog/fungus-mould-on-blinds-monsoon/]

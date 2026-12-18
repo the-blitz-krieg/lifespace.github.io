@@ -8,10 +8,10 @@ h1: "Motorized blinds for skylights, foyers and hard-to-reach windows"
 primary_keyword: "motorized blinds for high windows"
 secondary_keywords: ["motorized skylight shades", "blinds for tall windows", "remote control blinds high windows", "clerestory window shades", "foyer window blinds"]
 category: "Motorized and smart|/ca-en/blog/topic/motorized-and-smart/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Philip"
+published: 2026-12-07
+updated: 2026-12-10
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/motorized-blinds/, /ca-en/skylight-blinds/, /ca-en/blog/battery-vs-hardwired-motorized-blinds/, /ca-en/blog/smart-blind-schedules/]

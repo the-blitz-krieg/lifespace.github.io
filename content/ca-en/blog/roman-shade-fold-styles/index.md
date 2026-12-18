@@ -8,10 +8,10 @@ h1: "Roman shade styles: flat, hobbled and relaxed folds"
 primary_keyword: "roman shade styles"
 secondary_keywords: ["flat roman shade", "hobbled roman shade", "relaxed roman shade", "types of roman shades", "roman shade fold styles"]
 category: "Style and design|/ca-en/blog/topic/style-and-design/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-18
+updated: 2026-12-18
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/roman-shades/, /ca-en/blog/layering-blinds-and-curtains/, /ca-en/blog/window-coverings-heritage-homes/, /ca-en/blog/blind-and-shade-fabrics-explained/]

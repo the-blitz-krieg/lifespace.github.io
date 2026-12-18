@@ -8,10 +8,10 @@ h1: "Battery vs hardwired motorized blinds: which should you pick?"
 primary_keyword: "battery vs hardwired motorized blinds"
 secondary_keywords: ["battery powered motorized blinds", "hardwired motorized shades", "rechargeable motorized blinds", "how long do blind batteries last", "motorized blinds without wiring"]
 category: "Motorized and smart|/ca-en/blog/topic/motorized-and-smart/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Liz"
+published: 2026-12-16
+updated: 2026-12-16
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/motorized-blinds/, /ca-en/blog/are-motorized-blinds-worth-it/, /ca-en/blog/smart-blinds-alexa-google-apple-home/]

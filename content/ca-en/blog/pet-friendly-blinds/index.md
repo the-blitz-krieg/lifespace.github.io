@@ -8,10 +8,10 @@ h1: "Pet-friendly blinds for cats, dogs and window watchers"
 primary_keyword: "pet friendly blinds"
 secondary_keywords: ["best blinds for cats", "blinds for dogs", "cat proof blinds", "top down bottom up shades for pets", "durable blinds for pets"]
 category: "Safety|/ca-en/blog/topic/safety/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-02
+updated: 2026-12-02
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/faux-wood-blinds/, /ca-en/roller-blinds/, /ca-en/blog/top-down-bottom-up-shades/, /ca-en/blog/cordless-blinds-guide/]

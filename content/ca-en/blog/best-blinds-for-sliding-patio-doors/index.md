@@ -8,10 +8,10 @@ h1: "The best blinds for sliding patio doors"
 primary_keyword: "best blinds for sliding doors"
 secondary_keywords: ["sliding glass door blinds", "patio door window treatments", "vertical blinds vs panel track", "blinds for patio doors canada", "sliding door coverings"]
 category: "Room by room|/ca-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Thomas"
+published: 2026-12-18
+updated: 2026-12-18
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/patio-door-blinds/, /ca-en/vertical-blinds/, /ca-en/cellular-shades/]

@@ -8,10 +8,10 @@ h1: "Blind fabrics explained: sunscreen, dimout, blackout and sheer"
 primary_keyword: "blind fabrics explained"
 secondary_keywords: ["types of blind fabric", "sunscreen fabric openness factor", "best fabric for blinds india", "blackout fabric blinds", "polyester vs pvc blind fabric"]
 category: "Craft and materials|/in-en/blog/topic/craft-and-materials/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-18
+updated: 2026-12-18
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/sunscreen-blinds/, /in-en/blackout-blinds/, /in-en/sheer-blinds/, /in-en/blog/blackout-vs-dimout-blinds/]

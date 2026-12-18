@@ -8,8 +8,8 @@ h1: "Blinds for allergy sufferers: dust, mould and easy-clean choices"
 primary_keyword: "blinds for allergies"
 secondary_keywords: ["best window coverings for allergies", "hypoallergenic blinds", "dust free blinds", "blinds for asthma", "easy clean window shades"]
 category: "Safety|/ca-en/blog/topic/safety/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
+author: "Liz"
+reviewed_by: "Philip"
 published: 2026-12-08
 updated: 2026-12-08
 reading_time: "6 min"

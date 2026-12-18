@@ -8,10 +8,10 @@ h1: "Hospital blinds: hygiene, safety and easy cleaning"
 primary_keyword: "hospital blinds"
 secondary_keywords: ["blinds for hospitals india", "clinic window blinds", "healthcare blinds", "antimicrobial blinds", "patient room blinds"]
 category: "Projects and commercial|/in-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-02
+updated: 2026-12-02
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/commercial/, /in-en/motorised-blinds/, /in-en/roller-blinds/, /in-en/projects/]

@@ -8,10 +8,10 @@ h1: "Are motorized blinds worth it? An honest answer"
 primary_keyword: "are motorized blinds worth it"
 secondary_keywords: ["motorized blinds pros and cons", "smart blinds worth it", "should i get motorized blinds", "automatic blinds benefits", "motorized shades review"]
 category: "Motorized and smart|/ca-en/blog/topic/motorized-and-smart/"
-author: "{{AUTHOR: LifeSpace motorization specialist, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Beth"
+published: 2026-12-08
+updated: 2026-12-11
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/motorized-blinds/, /ca-en/blog/smart-blinds-alexa-google-apple-home/]

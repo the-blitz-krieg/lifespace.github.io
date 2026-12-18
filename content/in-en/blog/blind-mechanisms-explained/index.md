@@ -8,10 +8,10 @@ h1: "Chain, spring or motor: how blind mechanisms compare"
 primary_keyword: "blind mechanisms explained"
 secondary_keywords: ["chain operated blinds", "spring roller blinds", "cordless blinds india", "motorised vs manual blinds", "blind operating systems"]
 category: "Craft and materials|/in-en/blog/topic/craft-and-materials/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-01
+updated: 2026-12-01
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/roller-blinds/, /in-en/motorised-blinds/, /in-en/honeycomb-blinds/, /in-en/blog/kids-room-blinds/]

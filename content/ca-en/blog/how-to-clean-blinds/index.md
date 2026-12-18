@@ -8,10 +8,10 @@ h1: "How to clean every type of blind"
 primary_keyword: "how to clean blinds"
 secondary_keywords: ["how to clean cellular shades", "how to clean roller shades", "how to clean wood blinds", "cleaning roman shades", "best way to clean window blinds"]
 category: "Care and repair|/ca-en/blog/topic/care-and-repair/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Liz"
+published: 2026-12-07
+updated: 2026-12-07
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/warranty/, /ca-en/blog/mould-on-blinds/, /ca-en/blog/seasonal-blind-care/, /ca-en/blog/blinds-for-allergies/]

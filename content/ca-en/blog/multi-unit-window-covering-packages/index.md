@@ -8,10 +8,10 @@ h1: "Window covering packages for multi-unit developers"
 primary_keyword: "window coverings for condo developers"
 secondary_keywords: ["multi unit window coverings", "condo blinds package", "apartment building blinds", "developer window treatment package", "builder blinds package canada"]
 category: "Projects and commercial|/ca-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Beth"
+published: 2026-12-09
+updated: 2026-12-09
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/commercial/, /ca-en/trade/, /ca-en/projects/, /ca-en/blog/planning-window-coverings-for-a-new-build/]

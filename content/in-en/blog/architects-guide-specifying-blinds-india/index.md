@@ -8,10 +8,10 @@ h1: "An architect's guide to specifying blinds in India"
 primary_keyword: "specifying blinds architects india"
 secondary_keywords: ["blinds specification india", "window blinds schedule", "false ceiling pocket blinds detail", "motorised blinds conduit", "architect window treatment specification"]
 category: "Projects and commercial|/in-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-07
+updated: 2026-12-07
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/trade/, /in-en/commercial/, /in-en/blog/smart-home-planning-where-blinds-fit/, /in-en/blog/when-to-plan-blinds-in-an-interior-project/]

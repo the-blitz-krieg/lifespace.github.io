@@ -8,10 +8,10 @@ h1: "Kids' room blinds: safe, dark and fun"
 primary_keyword: "kids room blinds"
 secondary_keywords: ["child safe blinds india", "blackout blinds for kids room", "cordless blinds for children", "nursery blinds", "baby room blinds"]
 category: "Room by room|/in-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-06
+updated: 2026-12-06
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/blackout-blinds/, /in-en/honeycomb-blinds/, /in-en/motorised-blinds/, /in-en/blog/blind-mechanisms-explained/]

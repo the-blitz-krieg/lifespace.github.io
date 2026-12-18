@@ -345,7 +345,7 @@ def post_card(ctx, post, big=False):
     cat_label, cat_url = post.fm['category'].split('|')
     sw = ctx.topic_swatch(cat_url)
     rt = str(post.fm.get('reading_time', '')).replace(' min', '')
-    date = ctx.fmt_date(post.fm.get('updated') or post.fm.get('published'))
+    date = ctx.fmt_date(post.fm.get('published') or post.fm.get('updated'))
     cls = 'pc big' if big else 'pc'
     desc = f'<p class="ex">{esc(smart(post.meta))}</p>' if big or True else ''
     return (f'<article class="{cls}"><p class="tp"><span class="sw sw-{sw}" aria-hidden="true"></span>{esc(cat_label)}</p>'

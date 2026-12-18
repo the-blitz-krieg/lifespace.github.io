@@ -8,10 +8,10 @@ h1: "How to choose window blinds: a room-by-hour guide"
 primary_keyword: "how to choose blinds"
 secondary_keywords: ["best blinds for each room", "types of blinds", "choosing window coverings", "what blinds should i get", "blinds buying guide canada"]
 category: "Buying guides|/ca-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Mathew"
+published: 2026-12-03
+updated: 2026-12-03
 reading_time: "9 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/blinds/, /ca-en/light-study/, /ca-en/blog/zebra-blinds-vs-roller-blinds/, /ca-en/blog/best-blinds-for-bedrooms/]

@@ -8,10 +8,10 @@ h1: "Basement window blinds: light, privacy and small windows"
 primary_keyword: "basement window blinds"
 secondary_keywords: ["blinds for small basement windows", "basement window coverings", "privacy for basement windows", "egress window blinds", "best blinds for basement"]
 category: "Room by room|/ca-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Thomas"
+published: 2026-12-18
+updated: 2026-12-18
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/cellular-shades/, /ca-en/faux-wood-blinds/, /ca-en/roller-blinds/, /ca-en/blog/window-condensation-and-blinds/]

@@ -8,10 +8,10 @@ h1: "Pre-monsoon checklist for windows and blinds"
 primary_keyword: "pre monsoon checklist"
 secondary_keywords: ["monsoon home preparation", "pre monsoon home maintenance", "blinds before monsoon", "monsoon window care"]
 category: "Care and maintenance|/in-en/blog/topic/care-and-maintenance/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-05
+updated: 2026-12-05
 reading_time: "5 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/outdoor-blinds/, /in-en/blog/monsoon-blinds-kerala-balconies/, /in-en/blog/fungus-mould-on-blinds-monsoon/, /in-en/kl/kozhikode/]

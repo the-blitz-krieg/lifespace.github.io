@@ -8,10 +8,10 @@ h1: "Do blinds keep rooms cooler? What actually helps"
 primary_keyword: "do blinds keep rooms cooler"
 secondary_keywords: ["blinds to reduce heat", "heat reducing blinds", "blinds for hot rooms india", "do blinds reduce ac load"]
 category: "Heat and monsoon|/in-en/blog/topic/heat-and-monsoon/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-17
+updated: 2026-12-17
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/sunscreen-blinds/, /in-en/honeycomb-blinds/, /in-en/outdoor-blinds/, /in-en/blog/best-blinds-for-heat-west-facing-rooms/]

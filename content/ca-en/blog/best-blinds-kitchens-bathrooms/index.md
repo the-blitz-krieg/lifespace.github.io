@@ -8,10 +8,10 @@ h1: "Best blinds for kitchens and bathrooms"
 primary_keyword: "best blinds for kitchens and bathrooms"
 secondary_keywords: ["bathroom blinds moisture resistant", "kitchen window blinds", "blinds over kitchen sink", "best blinds for bathroom privacy", "waterproof blinds bathroom"]
 category: "Room by room|/ca-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Philip"
+published: 2026-12-14
+updated: 2026-12-17
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/faux-wood-blinds/, /ca-en/roller-blinds/, /ca-en/cellular-shades/, /ca-en/blog/mould-on-blinds/]

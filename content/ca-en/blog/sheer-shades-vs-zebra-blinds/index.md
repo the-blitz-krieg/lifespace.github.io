@@ -8,10 +8,10 @@ h1: "Sheer shades vs zebra blinds: two ways to soften daylight"
 primary_keyword: "sheer shades vs zebra blinds"
 secondary_keywords: ["zebra blinds vs sheer shades", "sheer shades", "zebra shades", "banded shades vs sheer shades", "light filtering shades for living room"]
 category: "Buying guides|/ca-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-15
+updated: 2026-12-18
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/sheer-shades/, /ca-en/zebra-blinds/, /ca-en/blog/zebra-blinds-vs-roller-blinds/, /ca-en/blog/light-filtering-vs-room-darkening-vs-blackout/]

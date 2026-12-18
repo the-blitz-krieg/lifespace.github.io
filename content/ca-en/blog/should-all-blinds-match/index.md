@@ -8,10 +8,10 @@ h1: "Should all the blinds in a house match?"
 primary_keyword: "should all blinds in house match"
 secondary_keywords: ["do window treatments need to match", "mixing blinds in different rooms", "matching blinds throughout house", "different blinds in open concept", "same blinds every room"]
 category: "Style and design|/ca-en/blog/topic/style-and-design/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-17
+updated: 2026-12-17
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/blinds/, /ca-en/blog/choosing-blind-colours/, /ca-en/blog/inside-your-light-plan/, /ca-en/blog/blinds-vs-shades-vs-shutters/]

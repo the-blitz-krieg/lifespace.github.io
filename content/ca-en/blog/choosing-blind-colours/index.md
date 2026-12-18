@@ -8,10 +8,10 @@ h1: "Choosing blind colours that work in low winter light"
 primary_keyword: "choosing blind colours"
 secondary_keywords: ["what colour blinds should i get", "best colour for window shades", "white or grey blinds", "blind colour north facing room", "neutral blind colours"]
 category: "Style and design|/ca-en/blog/topic/style-and-design/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Philip"
+published: 2026-12-11
+updated: 2026-12-13
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/roller-blinds/, /ca-en/roman-shades/, /ca-en/blog/blind-and-shade-fabrics-explained/, /ca-en/blog/should-all-blinds-match/]

@@ -8,9 +8,9 @@ h1: "Solar shades for offices: how to cut screen glare and heat"
 primary_keyword: "office solar shades glare"
 secondary_keywords: ["solar shades for offices", "best blinds for office glare", "solar shade openness factor", "commercial window shades canada", "reduce computer screen glare window"]
 category: "Projects and commercial|/ca-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace commercial consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
+author: "Thomas"
+reviewed_by: "Liz"
+published: 2026-12-08
 updated: 2026-12-08
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]

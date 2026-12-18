@@ -8,10 +8,10 @@ h1: "Are motorised blinds worth it in Indian homes?"
 primary_keyword: "are motorised blinds worth it"
 secondary_keywords: ["motorised blinds pros and cons", "automatic blinds india", "motorised blinds for villa", "smart blinds india"]
 category: "Motorised and smart|/in-en/blog/topic/motorised-and-smart/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-10
+updated: 2026-12-13
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/motorised-blinds/, /in-en/blog/motorised-blinds-power-cuts/, /in-en/blog/smart-home-planning-where-blinds-fit/, /in-en/blog/do-blinds-keep-rooms-cooler/]

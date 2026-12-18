@@ -8,10 +8,10 @@ h1: "Bamboo vs PVC chick blinds for balconies and sit-outs"
 primary_keyword: "bamboo vs pvc chick blinds"
 secondary_keywords: ["pvc chick blinds", "bamboo chick blinds", "chick blinds for balcony", "chik blinds for sit out"]
 category: "Buying guides|/in-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-14
+updated: 2026-12-14
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/bamboo-chick-blinds/, /in-en/outdoor-blinds/, /in-en/blog/balcony-blinds-guide/, /in-en/blog/clean-bamboo-chick-blinds/]

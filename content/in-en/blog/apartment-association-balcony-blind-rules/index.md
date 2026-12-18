@@ -8,10 +8,10 @@ h1: "Apartment association rules for balcony blinds"
 primary_keyword: "balcony blinds apartment rules"
 secondary_keywords: ["society rules balcony", "balcony blinds association approval", "zip screen apartment rules", "balcony covering rules india"]
 category: "Homes and housewarming|/in-en/blog/topic/homes-and-housewarming/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Liz"
+published: 2026-12-06
+updated: 2026-12-06
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/outdoor-blinds/, /in-en/bamboo-chick-blinds/, /in-en/blog/balcony-blinds-guide/, /in-en/blog/monsoon-blinds-kerala-balconies/]

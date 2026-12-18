@@ -8,10 +8,10 @@ h1: "Window coverings for salt air and coastal homes"
 primary_keyword: "blinds for coastal homes"
 secondary_keywords: ["window coverings ocean view", "blinds salt air", "best blinds for beach house", "shades for humid coastal home", "glare from water blinds"]
 category: "Energy and climate|/ca-en/blog/topic/energy-and-climate/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Beth"
+published: 2026-12-03
+updated: 2026-12-03
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/solar-shades/, /ca-en/faux-wood-blinds/, /ca-en/outdoor-shades/, /ca-en/pei/cavendish/]

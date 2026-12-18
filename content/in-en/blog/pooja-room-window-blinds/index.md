@@ -8,10 +8,10 @@ h1: "Window treatments for pooja rooms and prayer spaces"
 primary_keyword: "pooja room window blinds"
 secondary_keywords: ["pooja room window design", "prayer room blinds", "pooja room curtains", "blinds for mandir room", "pooja room window ideas"]
 category: "Room by room|/in-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Philip"
+published: 2026-12-03
+updated: 2026-12-03
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/sheer-blinds/, /in-en/roman-blinds/, /in-en/wooden-blinds/, /in-en/blog/vastu-blind-colours/]

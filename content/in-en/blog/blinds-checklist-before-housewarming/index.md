@@ -8,10 +8,10 @@ h1: "The blinds checklist before your housewarming"
 primary_keyword: "blinds before housewarming"
 secondary_keywords: ["griha pravesh interiors", "new flat checklist blinds", "housewarming preparation", "blinds for new house"]
 category: "Homes and housewarming|/in-en/blog/topic/homes-and-housewarming/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-15
+updated: 2026-12-15
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/light-study/, /in-en/blog/planning-blinds-for-a-new-home/, /in-en/blog/apartment-association-balcony-blind-rules/, /in-en/kl/kochi/]

@@ -8,10 +8,10 @@ h1: "Window coverings for healthcare and schools: safety and cleanability"
 primary_keyword: "window coverings for healthcare facilities"
 secondary_keywords: ["school window blinds", "classroom shades", "long term care window coverings", "hospital window shades canada", "cleanable window shades"]
 category: "Projects and commercial|/ca-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Liz"
+published: 2026-12-16
+updated: 2026-12-16
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/commercial/, /ca-en/solar-shades/, /ca-en/motorized-blinds/, /ca-en/projects/]

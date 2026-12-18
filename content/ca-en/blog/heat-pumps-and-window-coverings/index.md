@@ -8,9 +8,9 @@ h1: "Heat pumps and window coverings: get more from both"
 primary_keyword: "heat pump and window coverings"
 secondary_keywords: ["blinds and mini split", "cellular shades heat pump", "window coverings energy savings canada", "keep heat in with blinds", "heat pump efficiency winter windows"]
 category: "Energy and climate|/ca-en/blog/topic/energy-and-climate/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-06
+author: "Liz"
+reviewed_by: "Mathew"
+published: 2026-12-08
 updated: 2026-12-08
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]

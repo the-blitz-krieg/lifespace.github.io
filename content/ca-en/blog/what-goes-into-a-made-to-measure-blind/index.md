@@ -8,10 +8,10 @@ h1: "What goes into a made-to-measure blind: nine decisions"
 primary_keyword: "made to measure blinds"
 secondary_keywords: ["custom blinds quality", "how custom blinds are made", "what to look for in custom blinds", "custom blinds explained"]
 category: "Craft and materials|/ca-en/blog/topic/craft-and-materials/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-17
+updated: 2026-12-17
 reading_time: "8 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/light-study/, /ca-en/how-it-works/, /ca-en/blog/custom-blinds-vs-store-bought/]

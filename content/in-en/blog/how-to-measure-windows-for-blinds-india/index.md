@@ -8,10 +8,10 @@ h1: "How to measure windows for blinds in Indian homes"
 primary_keyword: "how to measure windows for blinds"
 secondary_keywords: ["how to measure for blinds india", "measuring sliding windows for blinds", "blinds size for window", "inside or outside mount blinds india", "window blind measurement guide"]
 category: "Buying guides|/in-en/blog/topic/buying-guides/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-14
+updated: 2026-12-14
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/roller-blinds/, /in-en/zebra-blinds/, /in-en/how-it-works/, /in-en/light-study/]

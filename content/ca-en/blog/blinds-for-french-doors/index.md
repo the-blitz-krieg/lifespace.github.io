@@ -8,10 +8,10 @@ h1: "Blinds for French doors that still open freely"
 primary_keyword: "blinds for french doors"
 secondary_keywords: ["french door shades", "door mounted blinds", "french door window coverings", "blinds for doors with handles", "privacy for french doors"]
 category: "Room by room|/ca-en/blog/topic/room-by-room/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Beth"
+reviewed_by: "Thomas"
+published: 2026-12-02
+updated: 2026-12-02
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/cellular-shades/, /ca-en/patio-door-blinds/, /ca-en/blog/best-blinds-for-sliding-patio-doors/, /ca-en/shutters/]

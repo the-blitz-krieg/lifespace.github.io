@@ -8,10 +8,10 @@ h1: "Blinds packages for builders and developers"
 primary_keyword: "blinds for builders and developers"
 secondary_keywords: ["builder blinds package india", "apartment project blinds", "sample flat blinds", "villa project window treatments", "developer interior package blinds"]
 category: "Projects and commercial|/in-en/blog/topic/projects-and-commercial/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Philip"
+reviewed_by: "Beth"
+published: 2026-12-05
+updated: 2026-12-05
 reading_time: "7 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/commercial/, /in-en/trade/, /in-en/projects/, /in-en/blog/blinds-gated-community-homes/]

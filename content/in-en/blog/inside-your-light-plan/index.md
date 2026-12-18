@@ -8,10 +8,10 @@ h1: "Inside your Light Plan: what every window gets"
 primary_keyword: "blinds quotation"
 secondary_keywords: ["blinds proposal", "what to check in a blinds quote", "light plan lifespace", "window blinds plan"]
 category: "Craft and materials|/in-en/blog/topic/craft-and-materials/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Thomas"
+reviewed_by: "Mathew"
+published: 2026-12-16
+updated: 2026-12-18
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/light-study/, /in-en/how-it-works/, /in-en/warranty/, /in-en/blog/what-makes-a-well-made-blind/]

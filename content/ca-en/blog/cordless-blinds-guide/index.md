@@ -8,10 +8,10 @@ h1: "Cordless blinds: types, pros and cons"
 primary_keyword: "cordless blinds"
 secondary_keywords: ["cordless shades", "cordless blinds pros and cons", "how do cordless blinds work", "best cordless window coverings", "child safe blinds"]
 category: "Safety|/ca-en/blog/topic/safety/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-08
-updated: 2026-12-08
+author: "Mathew"
+reviewed_by: "Beth"
+published: 2026-12-14
+updated: 2026-12-14
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/ca-en/cordless-blinds/, /ca-en/motorized-blinds/, /ca-en/cellular-shades/, /ca-en/blog/child-safe-window-coverings-checklist/]

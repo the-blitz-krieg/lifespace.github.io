@@ -8,10 +8,10 @@ h1: "Layering blinds and curtains the Indian way"
 primary_keyword: "blinds with curtains"
 secondary_keywords: ["curtains and blinds together", "blinds and curtains combination", "layering window treatments india", "sheer curtains with blinds"]
 category: "Style and Vastu|/in-en/blog/topic/style-and-vastu/"
-author: "{{AUTHOR: LifeSpace design consultant, name and photo}}"
-reviewed_by: "{{REVIEWER: senior designer}}"
-published: 2026-12-07
-updated: 2026-12-08
+author: "Liz"
+reviewed_by: "Thomas"
+published: 2026-12-18
+updated: 2026-12-18
 reading_time: "6 min"
 schema: [BlogPosting, BreadcrumbList, FAQPage]
 related: [/in-en/roman-blinds/, /in-en/sheer-blinds/, /in-en/blackout-blinds/, /in-en/blog/blinds-vs-curtains-india/]
