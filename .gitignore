@@ -1,0 +1,12 @@
+public/
+public-staging/
+public-preview/
+build-report-*.json
+qa/site_check_last.json
+__pycache__/
+*.pyc
+.wrangler/
+node_modules/
+.dev.vars
+.env*
+.DS_Store

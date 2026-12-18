@@ -1,0 +1,46 @@
+# LifeSpace Blinds: site settings
+# Every value in double curly braces on a page or in ui-copy.md comes from here.
+# Empty values must be filled by the owner before launch. Do not publish a page
+# while any value it uses is empty. Answers to the {{OWNER: ...}} notes inside
+# pages are written into the page text instead (see OWNER_INPUTS.md).
+
+site:
+  domain: "https://lifespaceblinds.com"   # choose www or bare domain once, and redirect the other in one hop
+  brand_name: "LifeSpace Blinds"
+  brand_line: "Every hour, exactly right."
+  general_email: "hello@lifespaceblinds.com"   # owner to confirm this inbox exists and is monitored
+  founding_year: "1980"                             # owner to confirm 1980; until then hide "Family-run since 1980" in the trust strip
+  year: "auto"                                  # current year, for the footer
+
+canada:                       # used on /ca-en/ pages
+  BUSINESS_NAME_CA: "LifeSpace Blinds"        # registered business name (footer, privacy, terms, schema)
+  PHONE_CA: "+1 902 540 0111"                # /ca-en/contact/, header, call buttons, messages
+  HQ_ADDRESS_HALIFAX: ""      # /ca-en/contact/, schema
+  HOURS_CA: ""                # /ca-en/contact/, call button (Atlantic Time)
+  TRADE_EMAIL: "hello@lifespaceblinds.com"             # /ca-en/contact/, /in-en/contact/, trade pages
+  REVIEW_LINK_CA: "https://share.google/6laTKqkMA7YhlP5x0"          # reviews page, review request message (for example the Google review link)
+
+india:                        # used on /in-en/ pages
+  BUSINESS_NAME_IN: "LifeSpace Blinds"        # registered business name (footer, privacy, terms, schema)
+  PHONE_IN: "+91 99471 06111"                # /in-en/contact/, header, call buttons
+  WHATSAPP_IN: "+91 99471 06111"             # /in-en/contact/, WhatsApp buttons on 415 pages, messages
+  OFFICE_ADDRESS_IN: ""       # /in-en/contact/, schema
+  HOURS_IN: "8 am to 10 pm every day"                # /in-en/contact/, call button (IST)
+  TRADE_EMAIL_IN: "hello@lifespaceblinds.com"          # /in-en/contact/, trade pages
+  REVIEW_LINK_IN: "https://share.google/4rQBsnp3XM6y53Et0"          # reviews page, review request message
+  LANGUAGES_IN: "English, Malayalam, Kannada and Tamil"            # consultant languages, for the form and schema (the pages that mention languages are updated in their text)
+
+security:
+  turnstile_sitekey: ""       # Cloudflare Turnstile SITE key (public). The matching SECRET key goes only in Cloudflare Pages
+                              # environment variables as TURNSTILE_SECRET, never in this file or anywhere in the repository.
+
+people:
+  # Blog bylines. Every post shows {{AUTHOR}} and {{REVIEWER}} until real names are given.
+  # Use real people only, with a short bio and photo each.
+  default_author: ""          # for example a LifeSpace design consultant
+  default_reviewer: ""        # for example a senior designer
+
+reviews:
+  sources: []                 # platforms to pull real reviews from; proof components stay hidden while empty
+projects:
+  items: []                   # published projects with permission; proof components stay hidden while empty

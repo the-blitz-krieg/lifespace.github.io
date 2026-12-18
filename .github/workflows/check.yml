@@ -1,0 +1,23 @@
+name: Check site
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install -r requirements.txt -r requirements-dev.txt
+      - name: Build the staging version
+        run: python3 sitegen/sg_main.py --target staging --out public-staging
+      - name: Check every page (dashes, banned words, schema, HTML, links, titles, hreflang, security hygiene)
+        run: python3 qa/site_check.py public-staging

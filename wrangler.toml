@@ -1,0 +1,16 @@
+# Cloudflare Pages project settings kept in the repository.
+# With this file present, bindings are read from here rather than from the dashboard.
+# Secrets (TURNSTILE_SECRET, FORM_WEBHOOK_SECRET) and webhook URLs are set in the dashboard, never here.
+name = "lifespace-blinds"
+pages_build_output_dir = "public"
+compatibility_date = "2025-01-01"
+
+# Private bucket for form requests and photos (production)
+[[r2_buckets]]
+binding = "LEADS"
+bucket_name = "lifespace-leads"
+
+# Preview deployments (every branch except main) write to a separate bucket
+[[env.preview.r2_buckets]]
+binding = "LEADS"
+bucket_name = "lifespace-leads-preview"

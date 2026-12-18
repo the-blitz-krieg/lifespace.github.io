@@ -1,0 +1,6 @@
+# Checks and brand-asset rendering (not needed by the Cloudflare build)
+beautifulsoup4
+html5lib
+playwright
+requests
+Pillow

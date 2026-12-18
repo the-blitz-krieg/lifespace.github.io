@@ -1,0 +1,69 @@
+# Permanent redirects from the old lifespaceblinds.com URLs (one hop each).
+# Format read by Cloudflare Pages and Netlify. GitHub Pages cannot send a 301 by itself:
+# if the site stays on GitHub Pages, load REDIRECTS_301.csv into Cloudflare Bulk Redirects instead.
+# Each old URL is listed with and without its trailing slash.
+
+/collections  /ca-en/blinds/  301
+/collections/  /ca-en/blinds/  301
+/collections/motorized-roller-blinds  /ca-en/motorized-blinds/  301
+/collections/motorized-roller-blinds/  /ca-en/motorized-blinds/  301
+/collections/natural-woven-shades  /ca-en/woven-wood-shades/  301
+/collections/natural-woven-shades/  /ca-en/woven-wood-shades/  301
+/collections/cellular-shades  /ca-en/cellular-shades/  301
+/collections/cellular-shades/  /ca-en/cellular-shades/  301
+/collections/roman-shades  /ca-en/roman-shades/  301
+/collections/roman-shades/  /ca-en/roman-shades/  301
+/collections/wood-blinds  /ca-en/wood-blinds/  301
+/collections/wood-blinds/  /ca-en/wood-blinds/  301
+/collections/commercial  /ca-en/commercial/  301
+/collections/commercial/  /ca-en/commercial/  301
+/smart-shading  /ca-en/motorized-blinds/  301
+/smart-shading/  /ca-en/motorized-blinds/  301
+/trade-program  /ca-en/trade/  301
+/trade-program/  /ca-en/trade/  301
+/our-process  /ca-en/how-it-works/  301
+/our-process/  /ca-en/how-it-works/  301
+/contact  /ca-en/contact/  301
+/contact/  /ca-en/contact/  301
+/locations  /ca-en/areas-we-serve/  301
+/locations/  /ca-en/areas-we-serve/  301
+/locations/halifax  /ca-en/ns/halifax/  301
+/locations/halifax/  /ca-en/ns/halifax/  301
+/locations/dartmouth  /ca-en/ns/dartmouth/  301
+/locations/dartmouth/  /ca-en/ns/dartmouth/  301
+/locations/bedford  /ca-en/ns/bedford/  301
+/locations/bedford/  /ca-en/ns/bedford/  301
+/locations/moncton  /ca-en/nb/moncton/  301
+/locations/moncton/  /ca-en/nb/moncton/  301
+/locations/saint-john  /ca-en/nb/saint-john/  301
+/locations/saint-john/  /ca-en/nb/saint-john/  301
+/locations/fredericton  /ca-en/nb/fredericton/  301
+/locations/fredericton/  /ca-en/nb/fredericton/  301
+/locations/charlottetown  /ca-en/pei/charlottetown/  301
+/locations/charlottetown/  /ca-en/pei/charlottetown/  301
+/locations/summerside  /ca-en/pei/summerside/  301
+/locations/summerside/  /ca-en/pei/summerside/  301
+/locations/st-johns  /ca-en/nl/st-johns/  301
+/locations/st-johns/  /ca-en/nl/st-johns/  301
+/locations/corner-brook  /ca-en/nl/corner-brook/  301
+/locations/corner-brook/  /ca-en/nl/corner-brook/  301
+/inspiration  /ca-en/blog/  301
+/inspiration/  /ca-en/blog/  301
+/inspiration/motorized-blinds-cost-canada-2025  /ca-en/blog/are-motorized-blinds-worth-it/  301
+/inspiration/motorized-blinds-cost-canada-2025/  /ca-en/blog/are-motorized-blinds-worth-it/  301
+/inspiration/best-window-treatments-atlantic-canada  /ca-en/blog/best-window-coverings-atlantic-canada-winters/  301
+/inspiration/best-window-treatments-atlantic-canada/  /ca-en/blog/best-window-coverings-atlantic-canada-winters/  301
+/inspiration/window-treatments-new-construction-renovation  /ca-en/blog/planning-window-coverings-for-a-new-build/  301
+/inspiration/window-treatments-new-construction-renovation/  /ca-en/blog/planning-window-coverings-for-a-new-build/  301
+/inspiration/motorized-roller-blinds-vs-cellular-shades  /ca-en/motorized-blinds/  301
+/inspiration/motorized-roller-blinds-vs-cellular-shades/  /ca-en/motorized-blinds/  301
+/inspiration/motorized-blinds-guide-halifax  /ca-en/motorized-blinds/  301
+/inspiration/motorized-blinds-guide-halifax/  /ca-en/motorized-blinds/  301
+/inspiration/natural-woven-shades-guide  /ca-en/woven-wood-shades/  301
+/inspiration/natural-woven-shades-guide/  /ca-en/woven-wood-shades/  301
+/inspiration/homekit-vs-google-home-vs-alexa-smart-blinds  /ca-en/blog/smart-blinds-alexa-google-apple-home/  301
+/inspiration/homekit-vs-google-home-vs-alexa-smart-blinds/  /ca-en/blog/smart-blinds-alexa-google-apple-home/  301
+
+# The old site was one page that loaded everything in place, plus a separate blog page (checked 18 December 2026)
+/blog.html  /ca-en/blog/  301
+/blog  /ca-en/blog/  301

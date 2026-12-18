@@ -1,0 +1,31 @@
+old_url,new_url,status,why_this_new_page_exists
+/collections/,/ca-en/blinds/,301,Product range hub
+/collections/motorized-roller-blinds/,/ca-en/motorized-blinds/,301,Product page (owner product line)
+/collections/natural-woven-shades/,/ca-en/woven-wood-shades/,301,Product page (owner product line)
+/collections/cellular-shades/,/ca-en/cellular-shades/,301,Product page (owner product line)
+/collections/roman-shades/,/ca-en/roman-shades/,301,Product page (owner product line)
+/collections/wood-blinds/,/ca-en/wood-blinds/,301,Product page (owner product line)
+/collections/commercial/,/ca-en/commercial/,301,Commercial projects page (owner audience)
+/smart-shading/,/ca-en/motorized-blinds/,301,Product page (owner product line)
+/trade-program/,/ca-en/trade/,301,Architects and designers page (owner audience)
+/our-process/,/ca-en/how-it-works/,301,"How a project runs, Light Study to fitting"
+/contact/,/ca-en/contact/,301,Contact page
+/locations/,/ca-en/areas-we-serve/,301,Hub for all location pages
+/locations/halifax/,/ca-en/ns/halifax/,301,Location page (city in the location workbook)
+/locations/dartmouth/,/ca-en/ns/dartmouth/,301,Location page (city in the location workbook)
+/locations/bedford/,/ca-en/ns/bedford/,301,Location page (town in the location workbook)
+/locations/moncton/,/ca-en/nb/moncton/,301,Location page (city in the location workbook)
+/locations/saint-john/,/ca-en/nb/saint-john/,301,Location page (city in the location workbook)
+/locations/fredericton/,/ca-en/nb/fredericton/,301,Location page (city in the location workbook)
+/locations/charlottetown/,/ca-en/pei/charlottetown/,301,Location page (city in the location workbook)
+/locations/summerside/,/ca-en/pei/summerside/,301,Location page (city in the location workbook)
+/locations/st-johns/,/ca-en/nl/st-johns/,301,Location page (city in the location workbook)
+/locations/corner-brook/,/ca-en/nl/corner-brook/,301,Location page (city in the location workbook)
+/inspiration/,/ca-en/blog/,301,Canada blog home
+/inspiration/motorized-blinds-cost-canada-2025/,/ca-en/blog/are-motorized-blinds-worth-it/,301,Blog post from keyword research (no prices on the new site)
+/inspiration/best-window-treatments-atlantic-canada/,/ca-en/blog/best-window-coverings-atlantic-canada-winters/,301,Blog post from keyword research
+/inspiration/window-treatments-new-construction-renovation/,/ca-en/blog/planning-window-coverings-for-a-new-build/,301,Blog post in the 63-post plan (written 8 December 2026)
+/inspiration/motorized-roller-blinds-vs-cellular-shades/,/ca-en/motorized-blinds/,301,Product page; this topic is not in the new blog plan
+/inspiration/motorized-blinds-guide-halifax/,/ca-en/motorized-blinds/,301,Product page
+/inspiration/natural-woven-shades-guide/,/ca-en/woven-wood-shades/,301,Product page; this topic is not in the new blog plan
+/inspiration/homekit-vs-google-home-vs-alexa-smart-blinds/,/ca-en/blog/smart-blinds-alexa-google-apple-home/,301,Blog post from keyword research
