@@ -6,5 +6,5 @@
 set -euo pipefail
 python3 -m pip install --quiet --disable-pip-version-check -r requirements.txt
 TARGET=staging
-if [ "${CF_PAGES_BRANCH:-}" = "${PRODUCTION_BRANCH:-main}" ]; then TARGET=production; fi
+case "${CF_PAGES_BRANCH:-}" in "${PRODUCTION_BRANCH:-lifespace-v2}"|main) TARGET=production ;; esac
 python3 sitegen/sg_main.py --target "$TARGET" --out public

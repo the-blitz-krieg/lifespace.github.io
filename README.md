@@ -115,7 +115,7 @@ Work through these in order. Nothing here needs a paid Cloudflare plan.
    - `TURNSTILE_SECRET`: the Turnstile secret key (type Secret)
    - `FORM_WEBHOOK_URL`: where each request is sent (your CRM, Zapier, Make or similar), https only. Optional per country: `FORM_WEBHOOK_URL_CA`, `FORM_WEBHOOK_URL_IN`
    - `FORM_WEBHOOK_SECRET`: a long random string (type Secret); see section 5
-   - Email to the inbox: `FORM_EMAIL_TO` = hello@lifespaceblinds.com, `FORM_EMAIL_FROM` = forms@lifespaceblinds.com, `CF_ACCOUNT_ID`, and `CF_EMAIL_TOKEN` (an API token limited to Email Sending, type Secret). Onboard lifespaceblinds.com in Email Service > Email Sending and verify hello@ as a destination; the Mailbux MX records stay as they are.
+   - Email to the inbox: `FORM_EMAIL_TO` = hello@lifespaceblinds.com, `FORM_EMAIL_FROM` = forms@mail.lifespaceblinds.com, `CF_ACCOUNT_ID`, and `CF_EMAIL_TOKEN` (an API token limited to Email Sending, type Secret). The sending subdomain mail.lifespaceblinds.com is onboarded in Email Service > Email Sending (DNS ready) and verify hello@ as a destination; the Mailbux MX records stay as they are.
    - `PRODUCTION_BRANCH`: the branch that builds the live site (main once the switch is done)
    - `ALLOWED_ORIGINS`: leave empty unless forms must be sent from another address
 10. Custom domains: add `lifespaceblinds.com` (the site's address). Add `www.lifespaceblinds.com` as a proxied DNS record and a Redirect Rule: when the hostname is `www.lifespaceblinds.com`, redirect with 301 to `https://lifespaceblinds.com` with the same path and query. Then switch off GitHub Pages for the old repository so it stops serving the old site.

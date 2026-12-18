@@ -31,7 +31,7 @@ india:                        # used on /in-en/ pages
   LANGUAGES_IN: "English, Malayalam, Kannada and Tamil"            # consultant languages, for the form and schema (the pages that mention languages are updated in their text)
 
 security:
-  turnstile_sitekey: ""       # Cloudflare Turnstile SITE key (public). The matching SECRET key goes only in Cloudflare Pages
+  turnstile_sitekey: "0x4AAAAAAG1Z1g5GXwsZn-U1"       # Cloudflare Turnstile SITE key (public). The matching SECRET key goes only in Cloudflare Pages
                               # environment variables as TURNSTILE_SECRET, never in this file or anywhere in the repository.
 
 people:

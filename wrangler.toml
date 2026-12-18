@@ -1,16 +1,30 @@
 # Cloudflare Pages project settings kept in the repository.
-# With this file present, bindings are read from here rather than from the dashboard.
-# Secrets (TURNSTILE_SECRET, FORM_WEBHOOK_SECRET) and webhook URLs are set in the dashboard, never here.
+# With this file present, bindings and plain variables are read from here rather than from the dashboard.
+# Secrets (TURNSTILE_SECRET, CF_EMAIL_TOKEN, FORM_WEBHOOK_SECRET) are set in the dashboard as type Secret, never here.
 name = "lifespace-blinds"
 pages_build_output_dir = "public"
 compatibility_date = "2025-01-01"
 
-# Private bucket for form requests and photos (production)
-[[r2_buckets]]
-binding = "LEADS"
-bucket_name = "lifespace-leads"
+[vars]
+PRODUCTION_BRANCH = "lifespace-v2"
+PYTHON_VERSION = "3.12"
+FORM_EMAIL_TO = "hello@lifespaceblinds.com"
+FORM_EMAIL_FROM = "forms@mail.lifespaceblinds.com"
+CF_ACCOUNT_ID = "235ac085b874bc8e12a3ebfef8aa4c40"
 
-# Preview deployments (every branch except main) write to a separate bucket
-[[env.preview.r2_buckets]]
-binding = "LEADS"
-bucket_name = "lifespace-leads-preview"
+[env.preview.vars]
+PRODUCTION_BRANCH = "lifespace-v2"
+PYTHON_VERSION = "3.12"
+FORM_EMAIL_TO = "hello@lifespaceblinds.com"
+FORM_EMAIL_FROM = "forms@mail.lifespaceblinds.com"
+CF_ACCOUNT_ID = "235ac085b874bc8e12a3ebfef8aa4c40"
+
+# Photo storage. R2 is not enabled on the account yet, so these stay off: requests still arrive by email,
+# and attached photos are skipped until R2 is on. To turn on: enable R2 in the dashboard, create both buckets,
+# then remove the leading "# " from the six lines below and push.
+# [[r2_buckets]]
+# binding = "LEADS"
+# bucket_name = "lifespace-leads"
+# [[env.preview.r2_buckets]]
+# binding = "LEADS"
+# bucket_name = "lifespace-leads-preview"

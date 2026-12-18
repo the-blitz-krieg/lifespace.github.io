@@ -20,7 +20,7 @@
 //   TURNSTILE_SECRET    Turnstile secret key (the site key is public, in build/site-data.yml)
 //   ALLOWED_ORIGINS     extra origins allowed to post, comma separated (for example a staging address)
 //   FORM_EMAIL_TO       inbox that gets each request by email (hello@lifespaceblinds.com), sent with Cloudflare Email Service
-//   FORM_EMAIL_FROM     sender on the onboarded sending domain, for example forms@lifespaceblinds.com
+//   FORM_EMAIL_FROM     sender on the onboarded sending domain, for example forms@mail.lifespaceblinds.com
 //   CF_ACCOUNT_ID, CF_EMAIL_TOKEN   account id and an API token limited to Email Sending (type Secret)
 // At least one of LEADS, FORM_WEBHOOK_URL or the email settings must be set, or every submission is refused rather than lost.
 
