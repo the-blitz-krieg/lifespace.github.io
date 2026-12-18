@@ -350,7 +350,7 @@ def post_card(ctx, post, big=False):
     desc = f'<p class="ex">{esc(smart(post.meta))}</p>' if big or True else ''
     return (f'<article class="{cls}"><p class="tp"><span class="sw sw-{sw}" aria-hidden="true"></span>{esc(cat_label)}</p>'
             f'<h3><a href="{post.url}">{esc(smart(post.h1))}</a></h3>{desc}'
-            f'<p class="rd">{rt} min read · Updated {esc(date)}</p></article>')
+            f'<p class="rd">{rt} min read · {esc(date)}</p></article>')
 
 
 def post_list(ctx, attrs):
